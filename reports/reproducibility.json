@@ -1,0 +1,14 @@
+{
+  "exact_repreparation_checks": {
+    "train.jsonl": true,
+    "val.jsonl": true,
+    "test.jsonl": true,
+    "join_report.json": true,
+    "speaker_crosswalk.json": true,
+    "manifest.json": true
+  },
+  "mitweet_existing_files_unchanged": true,
+  "mitweet_new_files": [],
+  "fitting_performed": false,
+  "final_test_performance_evaluated": false
+}

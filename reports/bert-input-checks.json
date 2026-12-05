@@ -1,0 +1,22 @@
+{
+  "fitting_performed": false,
+  "test_split_loaded": false,
+  "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44",
+  "max_length": 384,
+  "max_chunks": 8,
+  "chunk_bounds_and_special_tokens_passed": true,
+  "coverage": {
+    "train": {
+      "speeches": 26755,
+      "chunks_used": 51408,
+      "speeches_subsampled": 316,
+      "token_coverage": 0.9710212602821078
+    },
+    "val": {
+      "speeches": 4806,
+      "chunks_used": 9004,
+      "speeches_subsampled": 111,
+      "token_coverage": 0.9290662996787108
+    }
+  }
+}

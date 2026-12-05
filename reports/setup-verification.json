@@ -1,0 +1,27 @@
+{
+  "nontraining_tests_passed": 11,
+  "ruff": "passed",
+  "compilation": "passed",
+  "dependency_compatibility": "passed",
+  "shell_syntax": "passed",
+  "vscode_json": "passed",
+  "cached_download_checksums": "passed",
+  "fresh_preparation_byte_identical": true,
+  "cuda_pretrained_inference": true,
+  "cuda_untrained_regression_checkpoint_roundtrip": true,
+  "fitting_runs_launched": 0,
+  "final_test_performance_evaluations": 0,
+  "existing_mitweet_files_unchanged": true,
+  "versions": {
+    "python": "3.12.16",
+    "project_source_sha256": "f1b9e8a24f387f48fa5757bc520d9446d98039a96da2fcabaad2dadf839988ac",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.4",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.16.0"
+  }
+}

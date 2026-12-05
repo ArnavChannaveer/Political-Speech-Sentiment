@@ -1,0 +1,17 @@
+{
+  "inference_only": true,
+  "fitting_performed": false,
+  "backward_performed": false,
+  "optimizer_created": false,
+  "head": "randomly initialized scalar regression head, no meaningful ideology predictions",
+  "temporary_checkpoint_deleted": true,
+  "speech_count": 2,
+  "coverage": {
+    "speeches": 2,
+    "chunks_used": 5,
+    "speeches_subsampled": 0,
+    "token_coverage": 1.0
+  },
+  "save_reload_max_absolute_difference": 0.0,
+  "passed": true
+}

@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Speeches: non-training tests",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["-m", "pytest", "-q"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Speeches: check prepared data",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/speeches",
+      "args": ["check-data"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Speeches: GPU inference preflight",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/speeches",
+      "args": ["preflight", "--require-cuda"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": []
+    }
+  ]
+}

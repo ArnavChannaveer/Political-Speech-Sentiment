@@ -1,0 +1,25 @@
+{
+  "test_performance_evaluated": true,
+  "model": "models/bert-base-c114",
+  "results_directory": "runs/bert-base-c114-final-test",
+  "checkpoint_epoch": 4,
+  "metrics": {
+    "speech": {
+      "n": 4816,
+      "mae": 0.26741126354036565,
+      "rmse": 0.36963214926444915,
+      "pearson_r": 0.5731694667097871,
+      "spearman_rho": 0.5593159577939321
+    },
+    "politician_mean": {
+      "n": 80,
+      "mae": 0.19645394502213837,
+      "rmse": 0.23353940939807283,
+      "pearson_r": 0.9042489053374185,
+      "spearman_rho": 0.80689643048989
+    },
+    "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+  },
+  "distilroberta_test_performance_evaluated": false,
+  "ensemble_fitting_performed": false
+}

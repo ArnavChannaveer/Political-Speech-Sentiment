@@ -1,0 +1,83 @@
+{
+  "scope": "Read saved validation predictions only; no fitting or new inference",
+  "final_test_accessed": false,
+  "all_models_share_data_manifest": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44",
+  "same_validation_ids_and_targets": true,
+  "models": {
+    "bert-base-c114": {
+      "validation": {
+        "speech": {
+          "n": 4806,
+          "mae": 0.251407864357753,
+          "rmse": 0.36273788200565615,
+          "pearson_r": 0.6515061803456631,
+          "spearman_rho": 0.6263605543115927
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.21249561332635314,
+          "rmse": 0.24900913851237638,
+          "pearson_r": 0.8816195075089446,
+          "spearman_rho": 0.8633148343166758
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      },
+      "best_epoch": 4,
+      "epochs_completed": 6,
+      "settings_sha256": "423963b8d19e7b9a347b25a7f49690fe1adf15b69f8171521d597f1860eaa46d",
+      "validation_predictions_sha256": "3b936e82b0f18ac45450f446ef69dc8fdc540940140297d71e074682fcd2a368",
+      "checkpoint_integrity": "passed"
+    },
+    "distilroberta-c114-run2": {
+      "validation": {
+        "speech": {
+          "n": 4806,
+          "mae": 0.24874664280814698,
+          "rmse": 0.35510261272456867,
+          "pearson_r": 0.6624622165381806,
+          "spearman_rho": 0.6350653322339009
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.193536372239334,
+          "rmse": 0.22807591567883262,
+          "pearson_r": 0.9068663951615531,
+          "spearman_rho": 0.8753992494165399
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      },
+      "best_epoch": 6,
+      "epochs_completed": 8,
+      "settings_sha256": "2e46ed077f0eb61c8a65f32af1453a5352e8cdad7861c20a7003da762a544fd5",
+      "validation_predictions_sha256": "07a42e3de169874d214fbf1d4aa8d65c06d8493d0b8a9653ebc4183ef562c150",
+      "checkpoint_integrity": "passed"
+    },
+    "ridge-c114": {
+      "validation": {
+        "speech": {
+          "n": 4806,
+          "mae": 0.3044565798459304,
+          "rmse": 0.3581648047485652,
+          "pearson_r": 0.6303854497290139,
+          "spearman_rho": 0.6169081091939086
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.28503922281430444,
+          "rmse": 0.30433599376612,
+          "pearson_r": 0.878040361386075,
+          "spearman_rho": 0.8522267095014755
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      },
+      "best_epoch": null,
+      "epochs_completed": null,
+      "settings_sha256": "dd9ad0d6a0ae92efe300db088c8cf736ab0ae51db57aa691ee5ed68187d87299",
+      "validation_predictions_sha256": "649ab01857fea5cc72f36ecc61e5e2c2e38fda5c69b92168a49fd555d7d04ea0",
+      "checkpoint_integrity": "passed"
+    }
+  },
+  "bert_minus_distilroberta_speech_mae": 0.002661221549605991,
+  "bert_relative_mae_increase_percent": 1.0698522478787924,
+  "interpretation": "DistilRoBERTa has slightly lower validation MAE in these single-seed runs; no statistical significance assessment or final-test performance evaluation performed."
+}

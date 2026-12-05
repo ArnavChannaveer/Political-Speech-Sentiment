@@ -1,0 +1,447 @@
+{
+  "backend": "transformer",
+  "backbone": "/home/user/Documents/ChatGPT/Political Sentiment/speeches-ideology/pretrained/bert-base-uncased",
+  "pretrained": {
+    "repository": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "files": {
+      "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+      "README.md": "9187b6018ea0010d884e78e098e328faa1b88b301570d0cce606bb35e4067e17",
+      "LICENSE": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+      "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+      "model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+    },
+    "fine_tuned": false
+  },
+  "epochs": 10,
+  "batch_size": 1,
+  "accumulation_steps": 8,
+  "learning_rate": 1e-05,
+  "max_length": 384,
+  "max_chunks": 8,
+  "chunk_selection": "nonoverlapping; evenly spaced if over cap",
+  "aggregation": "mean chunk logits per speech at training and inference",
+  "loss": "MSE on speech means, equal weight per speech",
+  "seed": 42,
+  "patience": 2,
+  "min_delta": 0.0,
+  "mixed_precision": true,
+  "gradient_checkpointing": true,
+  "weight_decay": 0.01,
+  "gradient_clip_norm": 1.0,
+  "selection_metric": "validation speech MAE",
+  "device": {
+    "torch": "2.11.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "device": "cuda:0",
+    "cuda_matmul_passed": true,
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "memory_gib": 11.62371826171875
+  },
+  "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44",
+  "data_manifest": {
+    "schema_version": 1,
+    "task": "speaker-derived ideology regression",
+    "target": "Voteview nominate_dim1",
+    "congress": 114,
+    "seed": 42,
+    "min_words": 50,
+    "cleaning_version": 1,
+    "split_method": "seeded Bioguide shuffle 70/15/15; before chunking",
+    "provenance": {
+      "congress": 114,
+      "retrieved_at": "2026-12-04T02:49:00.965359+00:00",
+      "files": {
+        "114_SpeakerMap.txt": {
+          "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+          "sha256": "1ce04286d2b7fcc7741dfc1445ca9801110737a97dd466cf981359df13894431",
+          "bytes": 3573490,
+          "member": "hein-daily/114_SpeakerMap.txt",
+          "crc32": 837658417
+        },
+        "descr_114.txt": {
+          "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+          "sha256": "a3931c467b27a640f1c16759fd1678d396fde1c8813d8a645572a94149d16fb3",
+          "bytes": 11896715,
+          "member": "hein-daily/descr_114.txt",
+          "crc32": 3780177216
+        },
+        "speeches_114.txt": {
+          "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+          "sha256": "045d12940c8f76c2d48457a463d812dca344af7ea7a1b23f5c443762212fc35c",
+          "bytes": 130969173,
+          "member": "hein-daily/speeches_114.txt",
+          "crc32": 3775561561
+        },
+        "members.csv": {
+          "url": "https://voteview.com/static/data/out/members/HS114_members.csv",
+          "sha256": "99895cf8f4aa14e58df2f24d019d2c1eeb306ce973314574647cd4782bf40fd8",
+          "bytes": 64571
+        },
+        "codebook.pdf": {
+          "url": "https://stacks.stanford.edu/file/druid:md374tz9962/codebook_v4.pdf",
+          "sha256": "795598c9fabcb0123bc8584dbde58ca4304f557c236d1f5a34aac902a6beb9ad",
+          "bytes": 319980
+        },
+        "LICENSE-stanford.pdf": {
+          "url": "https://stacks.stanford.edu/file/druid:md374tz9962/Open%20Data%20Commons%20Attribution%20License%20(ODC-By)%20v1.0.pdf",
+          "sha256": "68692dec156260acae5af1453a247e9a4b9a69efba64711f07ba7fba43da0d52",
+          "bytes": 81215
+        },
+        "legislators-current.yaml": {
+          "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/1473ea983d5538c25f5d315626445ab038d8141b/legislators-current.yaml",
+          "sha256": "fffa73856443d0cc18abfe06ddd221d2b1af8f2d627fba621c92c0f60c221630",
+          "bytes": 967460
+        },
+        "legislators-historical.yaml": {
+          "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/1473ea983d5538c25f5d315626445ab038d8141b/legislators-historical.yaml",
+          "sha256": "b48795f65245c4d2afdf185153f70a139d72c67458731132af19f01ead7af5e5",
+          "bytes": 8090855
+        }
+      },
+      "stanford_license": "ODC-By 1.0",
+      "legislators_revision": "1473ea983d5538c25f5d315626445ab038d8141b",
+      "archive": {
+        "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+        "bytes": 2817259858,
+        "etag": "W/\"bdc17b3b539979856dfba0fa0e573f23\"",
+        "last_modified": "Tue, 12 Dec 2017 02:32:29 GMT"
+      }
+    },
+    "join_report": {
+      "raw_speeches": 112290,
+      "stanford_mapped_speeches": 67971,
+      "unmapped_upstream_speeches": 44319,
+      "stanford_speaker_profiles": 542,
+      "eligible_voting_profiles": 537,
+      "matched_voting_profiles": 537,
+      "excluded_speakers": [
+        {
+          "speakerid": "114118680",
+          "reason": "nonvoting_no_rollcall_label"
+        },
+        {
+          "speakerid": "114120680",
+          "reason": "nonvoting_no_rollcall_label"
+        },
+        {
+          "speakerid": "114120820",
+          "reason": "nonvoting_no_rollcall_label"
+        },
+        {
+          "speakerid": "114121180",
+          "reason": "nonvoting_no_rollcall_label"
+        },
+        {
+          "speakerid": "114123310",
+          "reason": "nonvoting_no_rollcall_label"
+        }
+      ],
+      "identity_coverage": 1.0,
+      "exclusions": {
+        "short_speech": 31145,
+        "unlabelled_speaker_speeches": 329,
+        "speech_map_chamber_disagreement": 44,
+        "repeat_text_same_politician": 46,
+        "shared_text_across_politicians": 30
+      },
+      "inconsistent_records": [
+        {
+          "speech_id": "1140005089",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140005090",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140005091",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140005092",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140005093",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140005094",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140005605",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140007089",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140009730",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140012552",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140012640",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140015481",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140022547",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140025677",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140026767",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140038946",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140041678",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140043322",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140049268",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140056578",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140059470",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140061852",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140063979",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140066505",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140068594",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140070525",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140075298",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140082841",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140082842",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140082843",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140084526",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140085366",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140086523",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140089357",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140095348",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140102596",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140107395",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140107396",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140108415",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140109443",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140109444",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140109445",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140110491",
+          "reason": "speech_map_chamber_disagreement"
+        },
+        {
+          "speech_id": "1140112224",
+          "reason": "speech_map_chamber_disagreement"
+        }
+      ],
+      "labelled_mapped_speeches": 67642,
+      "speech_label_coverage_among_voting_mapped": 1.0,
+      "splits": {
+        "train": {
+          "speeches": 26755,
+          "politicians": 375,
+          "chambers": {
+            "H": 17507,
+            "S": 9248
+          },
+          "parties_metadata_only": {
+            "R": 14832,
+            "D": 11827,
+            "I": 96
+          }
+        },
+        "val": {
+          "speeches": 4806,
+          "politicians": 80,
+          "chambers": {
+            "H": 3278,
+            "S": 1528
+          },
+          "parties_metadata_only": {
+            "R": 1901,
+            "D": 2776,
+            "I": 129
+          }
+        },
+        "test": {
+          "speeches": 4816,
+          "politicians": 80,
+          "chambers": {
+            "H": 3078,
+            "S": 1738
+          },
+          "parties_metadata_only": {
+            "D": 2463,
+            "R": 2353
+          }
+        }
+      },
+      "checks_passed": [
+        "unique_raw_keys",
+        "speech_metadata_key_equality",
+        "consistent_speaker_profiles",
+        "unique_natural_key",
+        "unique_voteview_bioguide_chamber",
+        "state_party_district_agreement",
+        "valid_service_dates",
+        "speech_length_consistency",
+        "finite_real_labels",
+        "no_politician_overlap",
+        "no_normalized_text_overlap"
+      ],
+      "retained_speeches": 36377
+    },
+    "files": {
+      "train.jsonl": "fe0cbcab0d5cfb0f9880de8b06ab159e3a617f9b1f996c9861ff7dd8761cd1f1",
+      "val.jsonl": "536d6b230cc5344ee8a22ff1b13fe8f7c0b4e9ecb776a79d44e9c6d7d178314d",
+      "test.jsonl": "ced3526a583bee74f3c29e08924e647b1b59282a6e9fc823e6ec61270834e1cb"
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "project_source_sha256": "3fc2091428ed99625be80fee03745afd365b5879c8911e739b74a918884f8980",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.4",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.16.0"
+  },
+  "coverage": {
+    "train": {
+      "speeches": 26755,
+      "chunks_used": 51408,
+      "speeches_subsampled": 316,
+      "token_coverage": 0.9710212602821078
+    },
+    "val": {
+      "speeches": 4806,
+      "chunks_used": 9004,
+      "speeches_subsampled": 111,
+      "token_coverage": 0.9290662996787108
+    }
+  },
+  "interpretation": "Predicted speaker-derived Voteview NOMINATE first dimension: lower/negative is more liberal and higher/positive more conservative in modern US congressional roll-call space. This is not an independently annotated ideology score for this speech, a probability, or a calibrated confidence. Zero does not establish neutrality.",
+  "validation_metrics": {
+    "speech": {
+      "n": 4806,
+      "mae": 0.251407864357753,
+      "rmse": 0.36273788200565615,
+      "pearson_r": 0.6515061803456631,
+      "spearman_rho": 0.6263605543115927
+    },
+    "politician_mean": {
+      "n": 80,
+      "mae": 0.21249561332635314,
+      "rmse": 0.24900913851237638,
+      "pearson_r": 0.8816195075089446,
+      "spearman_rho": 0.8633148343166758
+    },
+    "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+  },
+  "best_epoch": 4,
+  "epochs_completed": 6,
+  "stopped_early": true,
+  "model_files": {
+    "config.json": "c979cf758323f6c0c65501b29b443274b575a48f14ccb3a3162bb5df718f7158",
+    "tokenizer_config.json": "1f92c93d2e31974acffab86d48e80a9357acb18c68346c5472ef1d12c72d5d77",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "model.safetensors": "77e455070951fa9d6c0610d44b7cdbd8690df64e588c3b0736437343d28a17db"
+  }
+}

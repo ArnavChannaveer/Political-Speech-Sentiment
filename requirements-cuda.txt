@@ -1,0 +1,3 @@
+# Match the CUDA-enabled build already verified on this RTX 4070 Super.
+--index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128

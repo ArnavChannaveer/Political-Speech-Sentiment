@@ -1,0 +1,60 @@
+{
+  "congress": 114,
+  "retrieved_at": "2026-12-04T02:49:00.965359+00:00",
+  "files": {
+    "114_SpeakerMap.txt": {
+      "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+      "sha256": "1ce04286d2b7fcc7741dfc1445ca9801110737a97dd466cf981359df13894431",
+      "bytes": 3573490,
+      "member": "hein-daily/114_SpeakerMap.txt",
+      "crc32": 837658417
+    },
+    "descr_114.txt": {
+      "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+      "sha256": "a3931c467b27a640f1c16759fd1678d396fde1c8813d8a645572a94149d16fb3",
+      "bytes": 11896715,
+      "member": "hein-daily/descr_114.txt",
+      "crc32": 3780177216
+    },
+    "speeches_114.txt": {
+      "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+      "sha256": "045d12940c8f76c2d48457a463d812dca344af7ea7a1b23f5c443762212fc35c",
+      "bytes": 130969173,
+      "member": "hein-daily/speeches_114.txt",
+      "crc32": 3775561561
+    },
+    "members.csv": {
+      "url": "https://voteview.com/static/data/out/members/HS114_members.csv",
+      "sha256": "99895cf8f4aa14e58df2f24d019d2c1eeb306ce973314574647cd4782bf40fd8",
+      "bytes": 64571
+    },
+    "codebook.pdf": {
+      "url": "https://stacks.stanford.edu/file/druid:md374tz9962/codebook_v4.pdf",
+      "sha256": "795598c9fabcb0123bc8584dbde58ca4304f557c236d1f5a34aac902a6beb9ad",
+      "bytes": 319980
+    },
+    "LICENSE-stanford.pdf": {
+      "url": "https://stacks.stanford.edu/file/druid:md374tz9962/Open%20Data%20Commons%20Attribution%20License%20(ODC-By)%20v1.0.pdf",
+      "sha256": "68692dec156260acae5af1453a247e9a4b9a69efba64711f07ba7fba43da0d52",
+      "bytes": 81215
+    },
+    "legislators-current.yaml": {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/1473ea983d5538c25f5d315626445ab038d8141b/legislators-current.yaml",
+      "sha256": "fffa73856443d0cc18abfe06ddd221d2b1af8f2d627fba621c92c0f60c221630",
+      "bytes": 967460
+    },
+    "legislators-historical.yaml": {
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/1473ea983d5538c25f5d315626445ab038d8141b/legislators-historical.yaml",
+      "sha256": "b48795f65245c4d2afdf185153f70a139d72c67458731132af19f01ead7af5e5",
+      "bytes": 8090855
+    }
+  },
+  "stanford_license": "ODC-By 1.0",
+  "legislators_revision": "1473ea983d5538c25f5d315626445ab038d8141b",
+  "archive": {
+    "url": "https://stacks.stanford.edu/file/druid:md374tz9962/hein-daily.zip",
+    "bytes": 2817259858,
+    "etag": "W/\"bdc17b3b539979856dfba0fa0e573f23\"",
+    "last_modified": "Tue, 12 Dec 2017 02:32:29 GMT"
+  }
+}

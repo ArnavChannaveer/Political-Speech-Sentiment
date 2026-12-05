@@ -1,0 +1,128 @@
+[
+  {
+    "epoch": 1,
+    "train_mse": 0.14723749163052408,
+    "validation": {
+      "speech": {
+        "n": 4806,
+        "mae": 0.28277437787758514,
+        "rmse": 0.3654214948377964,
+        "pearson_r": 0.6100224408515235,
+        "spearman_rho": 0.5881242216346888
+      },
+      "politician_mean": {
+        "n": 80,
+        "mae": 0.25440903017039174,
+        "rmse": 0.2959721296904923,
+        "pearson_r": 0.8499722091971482,
+        "spearman_rho": 0.8470928842699135
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  },
+  {
+    "epoch": 2,
+    "train_mse": 0.09441058251134349,
+    "validation": {
+      "speech": {
+        "n": 4806,
+        "mae": 0.2709498873368185,
+        "rmse": 0.35247483779306166,
+        "pearson_r": 0.6352792735332993,
+        "spearman_rho": 0.6216767197637162
+      },
+      "politician_mean": {
+        "n": 80,
+        "mae": 0.2607213482304024,
+        "rmse": 0.29028760744566046,
+        "pearson_r": 0.8396127986677013,
+        "spearman_rho": 0.8258191564267966
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  },
+  {
+    "epoch": 3,
+    "train_mse": 0.06379254215520795,
+    "validation": {
+      "speech": {
+        "n": 4806,
+        "mae": 0.26964906277778883,
+        "rmse": 0.37106725018871883,
+        "pearson_r": 0.6216391390350204,
+        "spearman_rho": 0.5967740172011138
+      },
+      "politician_mean": {
+        "n": 80,
+        "mae": 0.23290154834227322,
+        "rmse": 0.26361848215457423,
+        "pearson_r": 0.8694090736168822,
+        "spearman_rho": 0.8472569791403288
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  },
+  {
+    "epoch": 4,
+    "train_mse": 0.04510299206530524,
+    "validation": {
+      "speech": {
+        "n": 4806,
+        "mae": 0.251407864357753,
+        "rmse": 0.36273788200565615,
+        "pearson_r": 0.6515061803456631,
+        "spearman_rho": 0.6263605543115927
+      },
+      "politician_mean": {
+        "n": 80,
+        "mae": 0.21249561332635314,
+        "rmse": 0.24900913851237638,
+        "pearson_r": 0.8816195075089446,
+        "spearman_rho": 0.8633148343166758
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  },
+  {
+    "epoch": 5,
+    "train_mse": 0.03216955854866038,
+    "validation": {
+      "speech": {
+        "n": 4806,
+        "mae": 0.25759483400375954,
+        "rmse": 0.36467627411138465,
+        "pearson_r": 0.6462913505411522,
+        "spearman_rho": 0.6219583221205325
+      },
+      "politician_mean": {
+        "n": 80,
+        "mae": 0.21926464217156755,
+        "rmse": 0.25411697825507196,
+        "pearson_r": 0.8811543154665235,
+        "spearman_rho": 0.8549928801741894
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  },
+  {
+    "epoch": 6,
+    "train_mse": 0.02478394838869326,
+    "validation": {
+      "speech": {
+        "n": 4806,
+        "mae": 0.2625765637245074,
+        "rmse": 0.3697236761012721,
+        "pearson_r": 0.6389836395641317,
+        "spearman_rho": 0.6208904029347165
+      },
+      "politician_mean": {
+        "n": 80,
+        "mae": 0.22898380104033725,
+        "rmse": 0.2692819162167503,
+        "pearson_r": 0.8655975442876207,
+        "spearman_rho": 0.8446783454623751
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  }
+]

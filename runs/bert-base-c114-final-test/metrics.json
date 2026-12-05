@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "model": "/home/user/Documents/ChatGPT/Political Sentiment/speeches-ideology/models/bert-base-c114",
+  "metrics": {
+    "speech": {
+      "n": 4816,
+      "mae": 0.26741126354036565,
+      "rmse": 0.36963214926444915,
+      "pearson_r": 0.5731694667097871,
+      "spearman_rho": 0.5593159577939321
+    },
+    "politician_mean": {
+      "n": 80,
+      "mae": 0.19645394502213837,
+      "rmse": 0.23353940939807283,
+      "pearson_r": 0.9042489053374185,
+      "spearman_rho": 0.80689643048989
+    },
+    "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+  },
+  "interpretation": "Predicted speaker-derived Voteview NOMINATE first dimension: lower/negative is more liberal and higher/positive more conservative in modern US congressional roll-call space. This is not an independently annotated ideology score for this speech, a probability, or a calibrated confidence. Zero does not establish neutrality.",
+  "settings_sha256": "423963b8d19e7b9a347b25a7f49690fe1adf15b69f8171521d597f1860eaa46d"
+}

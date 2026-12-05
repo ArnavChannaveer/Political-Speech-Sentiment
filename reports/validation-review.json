@@ -1,0 +1,108 @@
+{
+  "scope": "Saved validation predictions only; no fitting or inference run",
+  "final_test_accessed": false,
+  "original_model_and_run_files_preserved": true,
+  "metric_note": "Constant baseline politician correlation corrected to null for floating-point roundoff; original settings retain historical values.",
+  "models": {
+    "distilroberta-c114": {
+      "backend": "transformer",
+      "best_epoch": 6,
+      "epochs_completed": 8,
+      "validation": {
+        "speech": {
+          "n": 4806,
+          "mae": 0.24874664280814698,
+          "rmse": 0.35510261272456867,
+          "pearson_r": 0.6624622165381806,
+          "spearman_rho": 0.6350653322339009
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.193536372239334,
+          "rmse": 0.22807591567883262,
+          "pearson_r": 0.9068663951615531,
+          "spearman_rho": 0.8753992494165399
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      },
+      "settings_sha256": "2e46ed077f0eb61c8a65f32af1453a5352e8cdad7861c20a7003da762a544fd5",
+      "predictions_sha256": "07a42e3de169874d214fbf1d4aa8d65c06d8493d0b8a9653ebc4183ef562c150",
+      "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44"
+    },
+    "distilroberta-c114-run2": {
+      "backend": "transformer",
+      "best_epoch": 6,
+      "epochs_completed": 8,
+      "validation": {
+        "speech": {
+          "n": 4806,
+          "mae": 0.24874664280814698,
+          "rmse": 0.35510261272456867,
+          "pearson_r": 0.6624622165381806,
+          "spearman_rho": 0.6350653322339009
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.193536372239334,
+          "rmse": 0.22807591567883262,
+          "pearson_r": 0.9068663951615531,
+          "spearman_rho": 0.8753992494165399
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      },
+      "settings_sha256": "2e46ed077f0eb61c8a65f32af1453a5352e8cdad7861c20a7003da762a544fd5",
+      "predictions_sha256": "07a42e3de169874d214fbf1d4aa8d65c06d8493d0b8a9653ebc4183ef562c150",
+      "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44"
+    },
+    "mean-c114": {
+      "backend": "mean",
+      "best_epoch": null,
+      "epochs_completed": null,
+      "validation": {
+        "speech": {
+          "n": 4806,
+          "mae": 0.452172930079536,
+          "rmse": 0.46569275327219084,
+          "pearson_r": null,
+          "spearman_rho": null
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.43785474630910104,
+          "rmse": 0.45486554940752233,
+          "pearson_r": null,
+          "spearman_rho": null
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      },
+      "settings_sha256": "18759615b0e00f2273ca04ee1030b7376d442ff01078827e156c7ec37301d3f7",
+      "predictions_sha256": "6f5150edacb3118ce16d1f7620ec08869fd28c767addcc3d5a4c93f2c8490e95",
+      "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44"
+    },
+    "ridge-c114": {
+      "backend": "ridge",
+      "best_epoch": null,
+      "epochs_completed": null,
+      "validation": {
+        "speech": {
+          "n": 4806,
+          "mae": 0.3044565798459304,
+          "rmse": 0.3581648047485652,
+          "pearson_r": 0.6303854497290139,
+          "spearman_rho": 0.6169081091939086
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.28503922281430444,
+          "rmse": 0.30433599376612,
+          "pearson_r": 0.878040361386075,
+          "spearman_rho": 0.8522267095014755
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      },
+      "settings_sha256": "dd9ad0d6a0ae92efe300db088c8cf736ab0ae51db57aa691ee5ed68187d87299",
+      "predictions_sha256": "649ab01857fea5cc72f36ecc61e5e2c2e38fda5c69b92168a49fd555d7d04ea0",
+      "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44"
+    }
+  }
+}

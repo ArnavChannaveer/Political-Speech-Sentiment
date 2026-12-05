@@ -1,0 +1,53 @@
+{
+  "inference_only": true,
+  "fitting_performed": false,
+  "device": {
+    "torch": "2.11.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "device": "cuda:0",
+    "cuda_matmul_passed": true,
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "memory_gib": 11.62371826171875
+  },
+  "encoder_shape": [
+    4,
+    384,
+    768
+  ],
+  "finite_output": true,
+  "chunks_in_speech": [
+    4
+  ],
+  "coverage": {
+    "speeches": 1,
+    "chunks_used": 4,
+    "speeches_subsampled": 0,
+    "token_coverage": 1.0
+  },
+  "pretrained": {
+    "repository": "distilbert/distilroberta-base",
+    "revision": "fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b",
+    "files": {
+      "config.json": "c89c71e1352d0d95f0cc3da0b4d1d22b64c2be0bbdaa36cd9be451d6c781b4fa",
+      "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+      "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+      "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+      "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "README.md": "a4a8b2530f6a4db8c76049c25a2104b90782395085aea17ea86b31348de8ca94",
+      "model.safetensors": "2b11ca9cf3d2cbb44cc1a93ad96aedc2894231ae6e33e2d2268c3d7b1ff97663"
+    },
+    "fine_tuned": false
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.4",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.16.0"
+  }
+}
