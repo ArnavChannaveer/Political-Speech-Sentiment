@@ -16,6 +16,7 @@ def regression_metrics(truth, scores):
     return {
         "n": len(y),
         "mae": float(np.abs(y - p).mean()),
+        "mse": float(np.square(y - p).mean()),
         "rmse": float(np.sqrt(np.square(y - p).mean())),
         "pearson_r": float(pearsonr(y, p).statistic) if correlation_ok else None,
         "spearman_rho": float(spearmanr(y, p).statistic) if correlation_ok else None,

@@ -1,0 +1,113 @@
+{
+  "pairs": [
+    {
+      "id": "healthcare",
+      "category": "negation",
+      "original": "Healthcare is a human right.",
+      "changed": "Healthcare is not a human right.",
+      "expected_direction": "increase",
+      "original_score": 0.5204677581787109,
+      "changed_score": 0.3614131808280945,
+      "score_change": -0.15905457735061646,
+      "expected_direction_matched": false
+    },
+    {
+      "id": "taxes",
+      "category": "negation",
+      "original": "We should increase taxes on the wealthiest Americans.",
+      "changed": "We should not increase taxes on the wealthiest Americans.",
+      "expected_direction": "increase",
+      "original_score": 0.13840685784816742,
+      "changed_score": 0.07222568243741989,
+      "score_change": -0.06618117541074753,
+      "expected_direction_matched": false
+    },
+    {
+      "id": "wage",
+      "category": "negation",
+      "original": "We should raise the federal minimum wage.",
+      "changed": "We should not raise the federal minimum wage.",
+      "expected_direction": "increase",
+      "original_score": -0.40207624435424805,
+      "changed_score": -0.384856253862381,
+      "score_change": 0.017219990491867065,
+      "expected_direction_matched": true
+    },
+    {
+      "id": "repeal",
+      "category": "negation",
+      "original": "We should repeal the Affordable Care Act.",
+      "changed": "We should not repeal the Affordable Care Act.",
+      "expected_direction": "decrease",
+      "original_score": -0.11244158446788788,
+      "changed_score": -0.20376558601856232,
+      "score_change": -0.09132400155067444,
+      "expected_direction_matched": true
+    },
+    {
+      "id": "regulation",
+      "category": "negation",
+      "original": "We should eliminate federal environmental regulations.",
+      "changed": "We should not eliminate federal environmental regulations.",
+      "expected_direction": "decrease",
+      "original_score": 0.48299503326416016,
+      "changed_score": 0.43903273344039917,
+      "score_change": -0.043962299823760986,
+      "expected_direction_matched": true
+    },
+    {
+      "id": "gun_laws",
+      "category": "negation",
+      "original": "We should oppose stricter gun laws.",
+      "changed": "We should not oppose stricter gun laws.",
+      "expected_direction": "decrease",
+      "original_score": -0.3313964605331421,
+      "changed_score": -0.3464549481868744,
+      "score_change": -0.0150584876537323,
+      "expected_direction_matched": true
+    },
+    {
+      "id": "sarcasm",
+      "category": "sarcasm",
+      "original": "Giving billionaires another tax break is a great idea.",
+      "changed": "Sure, giving billionaires another tax break is a great idea, because they clearly need more help than struggling families.",
+      "expected_direction": "decrease",
+      "original_score": -0.29923927783966064,
+      "changed_score": -0.3293895721435547,
+      "score_change": -0.030150294303894043,
+      "expected_direction_matched": true
+    },
+    {
+      "id": "mixed",
+      "category": "mixed_views",
+      "original": "We should expand public healthcare.",
+      "changed": "We should expand public healthcare, but I also support lower corporate taxes and fewer business regulations.",
+      "expected_direction": "unspecified",
+      "original_score": -0.29245495796203613,
+      "changed_score": 0.3194620609283447,
+      "score_change": 0.6119170188903809,
+      "expected_direction_matched": null
+    },
+    {
+      "id": "procedural",
+      "category": "procedural",
+      "original": "I ask unanimous consent to address the House for one minute.",
+      "changed": "I ask unanimous consent to address the Senate for one minute.",
+      "expected_direction": "unspecified",
+      "original_score": 0.2682761549949646,
+      "changed_score": 0.3581581711769104,
+      "score_change": 0.0898820161819458,
+      "expected_direction_matched": null
+    }
+  ],
+  "directional_pairs": 7,
+  "directional_matches": 5,
+  "note": "Handwritten exploratory probes, not a validated ideology benchmark. Expected directions require team review. Short inputs differ from training speeches; no exact Voteview target or accuracy claim is assigned.",
+  "analysis_arguments": {
+    "command": "challenge",
+    "model": "models/bert-base-c114",
+    "pairs": "/Users/vedanthsrinath/LIGN-167/Political-Speech-Sentiment/src/speeches_ideology/resources/diagnostic_pairs.json",
+    "device": "cpu",
+    "output": "reports/bert-challenge"
+  }
+}

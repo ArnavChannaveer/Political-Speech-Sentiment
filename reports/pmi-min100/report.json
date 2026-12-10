@@ -1,0 +1,382 @@
+{
+  "groups": {
+    "positive": 14832,
+    "negative": 11923
+  },
+  "top_words": {
+    "negative": [
+      {
+        "word": "disparities",
+        "document_count": 121,
+        "group_count": 113,
+        "pmi": 1.0673769695740518
+      },
+      {
+        "word": "selma",
+        "document_count": 109,
+        "group_count": 101,
+        "pmi": 1.0560884024083268
+      },
+      {
+        "word": "flint",
+        "document_count": 230,
+        "group_count": 213,
+        "pmi": 1.0552808137149214
+      },
+      {
+        "word": "lgbt",
+        "document_count": 170,
+        "group_count": 157,
+        "pmi": 1.051291057187384
+      },
+      {
+        "word": "latino",
+        "document_count": 115,
+        "group_count": 105,
+        "pmi": 1.034816711155206
+      },
+      {
+        "word": "reproductive",
+        "document_count": 160,
+        "group_count": 144,
+        "pmi": 1.0140581509884086
+      },
+      {
+        "word": "womans",
+        "document_count": 159,
+        "group_count": 141,
+        "pmi": 0.9927296415478968
+      },
+      {
+        "word": "baltimore",
+        "document_count": 166,
+        "group_count": 142,
+        "pmi": 0.9407689325912159
+      },
+      {
+        "word": "shootings",
+        "document_count": 209,
+        "group_count": 178,
+        "pmi": 0.9344355433189736
+      },
+      {
+        "word": "preventive",
+        "document_count": 138,
+        "group_count": 117,
+        "pmi": 0.927901507238694
+      },
+      {
+        "word": "inequality",
+        "document_count": 130,
+        "group_count": 109,
+        "pmi": 0.9118777561819305
+      },
+      {
+        "word": "loophole",
+        "document_count": 337,
+        "group_count": 279,
+        "pmi": 0.8935777750807877
+      },
+      {
+        "word": "equality",
+        "document_count": 312,
+        "group_count": 257,
+        "pmi": 0.8862835747650885
+      },
+      {
+        "word": "sandy",
+        "document_count": 191,
+        "group_count": 157,
+        "pmi": 0.883253165289337
+      },
+      {
+        "word": "racial",
+        "document_count": 190,
+        "group_count": 155,
+        "pmi": 0.8723300413767483
+      },
+      {
+        "word": "riders",
+        "document_count": 233,
+        "group_count": 190,
+        "pmi": 0.8717307081101262
+      },
+      {
+        "word": "pollution",
+        "document_count": 354,
+        "group_count": 288,
+        "pmi": 0.8683806957927734
+      },
+      {
+        "word": "gun",
+        "document_count": 890,
+        "group_count": 724,
+        "pmi": 0.8682456056629039
+      },
+      {
+        "word": "progressive",
+        "document_count": 159,
+        "group_count": 128,
+        "pmi": 0.8531782891491032
+      },
+      {
+        "word": "color",
+        "document_count": 292,
+        "group_count": 235,
+        "pmi": 0.8527536321184411
+      },
+      {
+        "word": "african",
+        "document_count": 547,
+        "group_count": 439,
+        "pmi": 0.8487413511762603
+      },
+      {
+        "word": "guns",
+        "document_count": 530,
+        "group_count": 423,
+        "pmi": 0.8407265481028469
+      },
+      {
+        "word": "corporations",
+        "document_count": 416,
+        "group_count": 331,
+        "pmi": 0.8363089330995842
+      },
+      {
+        "word": "undocumented",
+        "document_count": 131,
+        "group_count": 104,
+        "pmi": 0.8330779610371005
+      },
+      {
+        "word": "loopholes",
+        "document_count": 232,
+        "group_count": 184,
+        "pmi": 0.8316422053628995
+      },
+      {
+        "word": "toxic",
+        "document_count": 220,
+        "group_count": 174,
+        "pmi": 0.8276450267575273
+      },
+      {
+        "word": "sequester",
+        "document_count": 143,
+        "group_count": 112,
+        "pmi": 0.8135448297126733
+      },
+      {
+        "word": "connecticut",
+        "document_count": 412,
+        "group_count": 322,
+        "pmi": 0.8104775953648572
+      },
+      {
+        "word": "luther",
+        "document_count": 160,
+        "group_count": 125,
+        "pmi": 0.8099174342081832
+      },
+      {
+        "word": "supplemental",
+        "document_count": 160,
+        "group_count": 125,
+        "pmi": 0.8099174342081832
+      }
+    ],
+    "positive": [
+      {
+        "word": "completes",
+        "document_count": 224,
+        "group_count": 220,
+        "pmi": 0.8251001713302495
+      },
+      {
+        "word": "dirksen",
+        "document_count": 195,
+        "group_count": 190,
+        "pmi": 0.8136206744445312
+      },
+      {
+        "word": "bureaucrats",
+        "document_count": 336,
+        "group_count": 320,
+        "pmi": 0.7807060519717961
+      },
+      {
+        "word": "prolife",
+        "document_count": 132,
+        "group_count": 124,
+        "pmi": 0.7608975708916159
+      },
+      {
+        "word": "amnesty",
+        "document_count": 150,
+        "group_count": 138,
+        "pmi": 0.7308011461454822
+      },
+      {
+        "word": "pennsylvanias",
+        "document_count": 111,
+        "group_count": 102,
+        "pmi": 0.7291048554845836
+      },
+      {
+        "word": "therein",
+        "document_count": 135,
+        "group_count": 124,
+        "pmi": 0.7284760931992383
+      },
+      {
+        "word": "reserved",
+        "document_count": 283,
+        "group_count": 257,
+        "pmi": 0.7120616862251898
+      },
+      {
+        "word": "unborn",
+        "document_count": 261,
+        "group_count": 236,
+        "pmi": 0.7058324326551508
+      },
+      {
+        "word": "obamacare",
+        "document_count": 550,
+        "group_count": 491,
+        "pmi": 0.6873867857658651
+      },
+      {
+        "word": "adjourn",
+        "document_count": 259,
+        "group_count": 231,
+        "pmi": 0.6860361335926978
+      },
+      {
+        "word": "overreach",
+        "document_count": 360,
+        "group_count": 312,
+        "pmi": 0.6446445023957676
+      },
+      {
+        "word": "russell",
+        "document_count": 132,
+        "group_count": 114,
+        "pmi": 0.6395912746694824
+      },
+      {
+        "word": "creators",
+        "document_count": 145,
+        "group_count": 125,
+        "pmi": 0.6369705745103466
+      },
+      {
+        "word": "prayer",
+        "document_count": 353,
+        "group_count": 303,
+        "pmi": 0.6307449900649648
+      },
+      {
+        "word": "intern",
+        "document_count": 147,
+        "group_count": 125,
+        "pmi": 0.6172073196889166
+      },
+      {
+        "word": "duplicative",
+        "document_count": 162,
+        "group_count": 136,
+        "pmi": 0.5987082182289087
+      },
+      {
+        "word": "bureaucracy",
+        "document_count": 297,
+        "group_count": 248,
+        "pmi": 0.5909725694493033
+      },
+      {
+        "word": "montana",
+        "document_count": 267,
+        "group_count": 222,
+        "pmi": 0.584815314525746
+      },
+      {
+        "word": "tape",
+        "document_count": 170,
+        "group_count": 140,
+        "pmi": 0.5709874606704588
+      },
+      {
+        "word": "resume",
+        "document_count": 343,
+        "group_count": 282,
+        "pmi": 0.5685819660891753
+      },
+      {
+        "word": "unelected",
+        "document_count": 135,
+        "group_count": 110,
+        "pmi": 0.5556394963370228
+      },
+      {
+        "word": "putin",
+        "document_count": 145,
+        "group_count": 118,
+        "pmi": 0.5538293392101009
+      },
+      {
+        "word": "bureaucratic",
+        "document_count": 230,
+        "group_count": 187,
+        "pmi": 0.5524997888064554
+      },
+      {
+        "word": "islamic",
+        "document_count": 355,
+        "group_count": 286,
+        "pmi": 0.5392915022495391
+      },
+      {
+        "word": "mandates",
+        "document_count": 377,
+        "group_count": 303,
+        "pmi": 0.5358486500674806
+      },
+      {
+        "word": "ranchers",
+        "document_count": 245,
+        "group_count": 195,
+        "pmi": 0.5217877546102342
+      },
+      {
+        "word": "rein",
+        "document_count": 140,
+        "group_count": 111,
+        "pmi": 0.5162282292683337
+      },
+      {
+        "word": "endeavors",
+        "document_count": 207,
+        "group_count": 164,
+        "pmi": 0.5151604269819525
+      },
+      {
+        "word": "hardearned",
+        "document_count": 168,
+        "group_count": 133,
+        "pmi": 0.5140603925856233
+      }
+    ]
+  },
+  "note": "Training speeches only; document-presence PMI in bits. Zero targets excluded. Groups use target sign. Associations are not causal explanations; frequent speakers contribute more documents. min_count applies within each group.",
+  "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44",
+  "analysis_arguments": {
+    "command": "linguistic",
+    "data": "data/processed/congress114",
+    "ridge_model": null,
+    "min_count": 100,
+    "top": 30,
+    "output": "reports/pmi-min100"
+  }
+}

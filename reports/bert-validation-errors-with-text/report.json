@@ -1,0 +1,354 @@
+{
+  "overall": {
+    "speech": {
+      "n": 4806,
+      "mae": 0.251407864357753,
+      "mse": 0.13157877104194934,
+      "rmse": 0.36273788200565615,
+      "pearson_r": 0.6515061803456632,
+      "spearman_rho": 0.6263605543115927
+    },
+    "politician_mean": {
+      "n": 80,
+      "mae": 0.21249561332635314,
+      "mse": 0.06200555106267584,
+      "rmse": 0.24900913851237638,
+      "pearson_r": 0.8816195075089446,
+      "spearman_rho": 0.8633148343166758
+    },
+    "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+  },
+  "target_groups": {
+    "negative": {
+      "speech": {
+        "n": 2824,
+        "mae": 0.258418896298164,
+        "mse": 0.1407570763088404,
+        "rmse": 0.3751760604154274,
+        "pearson_r": 0.2192936942831341,
+        "spearman_rho": 0.2529848592694757
+      },
+      "politician_mean": {
+        "n": 43,
+        "mae": 0.21364899376675728,
+        "mse": 0.06081479541424557,
+        "rmse": 0.24660655995785183,
+        "pearson_r": 0.5013045046179286,
+        "spearman_rho": 0.5178416434853199
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    },
+    "near_zero": {
+      "speech": {
+        "n": 146,
+        "mae": 0.33349227058234593,
+        "mse": 0.16155286815151104,
+        "rmse": 0.4019363981421825,
+        "pearson_r": -0.129813489924815,
+        "spearman_rho": -0.19022450567219013
+      },
+      "politician_mean": {
+        "n": 4,
+        "mae": 0.27610502794780273,
+        "mse": 0.10533168003014355,
+        "rmse": 0.3245484247845667,
+        "pearson_r": -0.26088722384823015,
+        "spearman_rho": -0.39999999999999997
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    },
+    "positive": {
+      "speech": {
+        "n": 1836,
+        "mae": 0.23409660209821534,
+        "mse": 0.11507781665649384,
+        "rmse": 0.3392312141541427,
+        "pearson_r": 0.2089513538236511,
+        "spearman_rho": 0.20053246637995892
+      },
+      "politician_mean": {
+        "n": 33,
+        "mae": 0.20328249158625689,
+        "mse": 0.05830548976002828,
+        "rmse": 0.2414652972168636,
+        "pearson_r": 0.4910468329326405,
+        "spearman_rho": 0.43740598972991296
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  },
+  "largest_errors": [
+    {
+      "speech_id": "1140034089",
+      "politician_id": "M001184",
+      "target": 0.652,
+      "prediction": -0.5850445628166199,
+      "absolute_error": 1.23704456281662,
+      "signed_error": -1.23704456281662,
+      "text": "Mr. Chairman. the Director of the FBI has also confirmed that he uses the information to build criminal cases against U.S. persons. but the Director of National Intelligence and the FBI are not above the Fourth Amendment. and this practice should end. At this time. I yield 11/2 minutes to the gentlewoman from California . my colleague."
+    },
+    {
+      "speech_id": "1140019061",
+      "politician_id": "S000033",
+      "target": -0.546,
+      "prediction": 0.6566284894943237,
+      "absolute_error": 1.2026284894943238,
+      "signed_error": 1.2026284894943238,
+      "text": "this motion is being offered by Senator BROWN of Ohio. Our big banks are too big. The largest banks are now 38 percent larger than they were before the crisis. In terms of outstanding loans. one out of seven Americans is being pursued by a debt collector. U.S. banks are so big that the six largest financial institutions in this country today have assets of roughly $9.8 trillion. which is equivalent to 60 percent of the Nations GDP. Being big and powerful is good for the banks and bad for this country. For example. Bloomberg says the toobigtofail subsidy is massive. By being big. they get huge subsidies. It amounts to $83 billion a year. and that is why I support this provision to stop too big to fail."
+    },
+    {
+      "speech_id": "1140069914",
+      "politician_id": "D000615",
+      "target": 0.695,
+      "prediction": -0.4971690773963928,
+      "absolute_error": 1.1921690773963927,
+      "signed_error": -1.1921690773963927,
+      "text": "I rise during this Christmas season to speak about a publicprivate partnership that creates real impact in the communities I represent: Meals on Wheels. Today. a national army of 2 million volunteers is preparing and delivering about 1 million meals to Americas most vulnerable. hungry. and isolated seniors. I am very proud of the Third District of South Carolina for many reasons. but I am especially proud of programs like Pickens County Meals on Wheels in Liberty. South Carolina. This is just one of thousands of Meals on Wheels programs across the country that provides more than just meals. Meals on Wheels provides nutritious meals. safety checks. and friendly visits on a daily basis. which allow seniors to age in their own homes with the independence and dignity that they deserve. The precious and powerful combination of nutrition and socialization has proven to improve health. reduce falls. avert unnecessary visits to the ER. and reduce hospital admissions and readmissions. This. in turn. saves billions of dollars in Medicaid and Medicare expenses. In fact. a Meals on Wheels program can provide a senior with meals for an entire year for less than the cost of 1 day in the hospital or a week in the nursing home. I call on my colleagues to learn more about these vital programs. the seniors they serve. and the grave and growing and expensive problem of senior hunger. a problem that will undoubtedly worsen if left unaddressed. Merry Christmas. America."
+    },
+    {
+      "speech_id": "1140031403",
+      "politician_id": "F000043",
+      "target": -0.472,
+      "prediction": 0.7099562287330627,
+      "absolute_error": 1.1819562287330627,
+      "signed_error": 1.1819562287330627,
+      "text": "Mr. Chairman. I think that we are at a point where it is difficult to reconcile what we are trying to do herethat is. in an appropriations billwith these policy riders. Now. I have heard my chairman claim that the President of the United States has done things that are illegal three or four times. I think that that kind of language is not useful in the debate. nor is it factual. because I think that the President has been acting well in concert with the precedents of former Presidents who have provided clemency and amnesty. And I have heard Members like Mr. KING criticize those other Presidents who have provided amnesty. like Ronald Reagan and others. and I have never heard anyone claim that President Reagan acted illegally in those matters. So I find it unusual that we would be in this type of circumstance. I heard the chairman run through a litany in which he also has the Supreme Court finally make some decision. which they have obviously not done yet. So I would like to try to get back on the tracks of moving an appropriations bill. And the point that we have to understand here is that. if we are a coequal branch of the governmentthat is. the President is coequal to us. but we are onehalf of the Congressthen the idea that what the House says goes is nonsensical."
+    },
+    {
+      "speech_id": "1140106197",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.4529414176940918,
+      "absolute_error": 1.1409414176940917,
+      "signed_error": -1.1409414176940917,
+      "text": "Mr. Chair. I have an amendment at the desk. The Acting CHAIR. The Clerk will designate the amendment. The text of the amendment is as follows: At the end of the bill (before the short title). insert the following: SEC. . None of the funds made available by this Act may be used to (1) designate any nonbank financial company as \"too big to fail\". (2) designate any nonbank financial company as a \"systemically important financial institution\". or (3) make a determination that material financial distress at a nonbank financial company. or the nature. scope. size. scale. concentration. interconnectedness. or mix of the activities of such company. could pose a threat to the financial stability of the United States. The Acting CHAIR. Pursuant to House Resolution 794. the gentleman from New Jersey and a Member opposed each will control 5 minutes. The Chair recognizes the gentleman from New Jersey."
+    },
+    {
+      "speech_id": "1140100451",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.6608467102050781,
+      "absolute_error": 1.1398467102050782,
+      "signed_error": 1.1398467102050782,
+      "text": "I rise today to honor one of the great servants. a truly great servant in Atlanta broadcasting history. Her name is Jocelyn Dorsey. She has been working at WSBTV in Atlanta for the last 40 years. She was the first regularly scheduled Black female anchor on Atlanta TV in the history of our great city. She is truly a pioneer. She was inducted into the Georgia Association of Broadcasters Hall of Fame among her many accolades and recognitions in the industry. Throughout her more than 40year awardwinning career. Jocelyn Dorsey has collected more hardware in terms of awards than I could possibly take 5 minutes to recite. It certainly would take us all day to recite the many awards that she has received. but my point is that in every professional recognition category that she has been considered under. she has won awards. and her recognition is duly noted by the professionals and her peers throughout the country. She has been giving back to her community in ways that have been unseen. While she started her career out in front of the camera. she is ending her career behind the cameras. She has been behind the cameras promoting community awareness. community service. making the station itself. WSB. which is the topranked station in the Atlanta market. truly representative of the community and truly responsive to the community. There are just so many things that have transpired as a result of her behindthescenes work that have helped so many individual Atlantans and not just Atlantans. people who are served by the Atlanta television market. She has truly left a great impact. We hate to see her go. She has been a true warrior for good and for fairness and inclusion as well. I will leave with the words of someone who has worked closely with Jocelyn for more than 40 years. His name is Mark Winne. who is an awardwinning investigative reporter in his own right. She has found her calling in life. the way to use the distinctive suite of gifts God has given her in a way that serves others. and at the same time she makes a living doing it. She lives and breathes the work. rolling up her sleeves. and sticking her arms all the way into the dirt to plant. harvest. and plant again year in. year out. She brings zest and joy to it. She digs new technology. and she uses it. but her keen people sense has enabled her to be such an effective steward of the considerable resources WSBTV invests in the community. She is a personal heroine and role model. and I think she may have the bestand in some ways toughestjob in the Atlanta television market. I will rest on those words of Mark Winne. and I will say to Jocelyn Dorsey: Work well done. I hope you enjoy your tremendous retirement. You are still a young woman. You have a lot to offer. but you deserve to have some fun. So have fun. By the way. she is an avid motorcyclist. and she rodeor. actually. piloted her motorcycle all the way from Anchorage. Alaska. to. I think. Tampa. Florida. in a ride to raise money for various charitable events and causes. So you will have a lot more time to ride now. When the group tells you. Hey. we are getting ready to go to Nevada. you wont have the excuse of having to go to work anymore. You will be able to jump on the bike and ride. So ride peacefully. ride strong. and we will see you soon."
+    },
+    {
+      "speech_id": "1140044666",
+      "politician_id": "P000602",
+      "target": 0.66,
+      "prediction": -0.4754316806793213,
+      "absolute_error": 1.1354316806793214,
+      "signed_error": -1.1354316806793214,
+      "text": "Mr. Chairman. I yield myself the balance of my time to close. As I close. I would like to offer my thanks first to Mr. WELCH for the respectful debate today and for the ice cream. I would like to thank my lead cosponsor. Mr. BUTTERFIELD. for his hard work all along the way. as well as being the chairman of the Congressional Black Caucus. he has leaned into this and really made us able to get where we are today I would like to thank Chairman UPTON. Chairman CONAWAY. and Ranking Member PETERSON for their support and effort in getting this legislation to the floor as well. I would like to thank all the staff on the Energy and Commerce and Agriculture Committees for their hard work. too. I would be remiss if I didnt thank Blake Hollander on my staff. who put in long hours making sure this commonsense bipartisan bill was ready for the floor. Mr. Chairman. it is really very simple. H.R. 1599 has two very simple goals. First. it is to ensure families in Kansas and across the country have access to nutritious and affordable food. and. second. it is to make sure that those who wish to avoid food products that contain GMOs will be able to do so. that they will not be denied the right to know. In place of a convoluted patchwork of loopholefilled State or local labeling laws. we will ensure that our food policy is science based and transparent to consumers. Lets be very clear. Consumers who wish to avoid foods containing GMOs are able to do so today. and they will be able to do so after this bill becomes lawexcept it is better now. There will now be a clear standard about what that term really means. Mr. Chairman. this is a commonsense. proconsumer. profarmer bill that brings clarity to food labeling and keeps affordable food for our constituents. I encourage all my colleagues to support H.R. 1599. and I yield back the balance of my time."
+    },
+    {
+      "speech_id": "1140032960",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.4441673457622528,
+      "absolute_error": 1.1321673457622528,
+      "signed_error": -1.1321673457622528,
+      "text": "amendment seeks to empower HUDs efforts in enforcing the Fair Housing Act in such a way that relies on the disparate impact doctrine. It weakens our ability to protect Americans from discriminatory policies that deny them access to quality housing. quality neighborhood schools. and other resources. The disparate impact doctrine is a very effective legal tool that has been used for decades to address seemingly neutral policies that have the effect of discriminating against protected classes. The disparate impact doctrine provides legal redress for victims of hidden discrimination. It ensures that women cannot be evicted from their apartments solely because they were victims of domestic violence. and it ensures that veterans with disabilities are not barred from living in certain places solely because of the lack of accommodations for their disability. This amendment ignores the realities of harmful discrimination in our Nation today. and it would eliminate wellestablished. decadesold protections for American families. I urge my colleagues to vote \"no.\""
+    },
+    {
+      "speech_id": "1140071565",
+      "politician_id": "G000552",
+      "target": 0.644,
+      "prediction": -0.4879816770553589,
+      "absolute_error": 1.131981677055359,
+      "signed_error": -1.131981677055359,
+      "text": "Mr. Chairman. I appreciate the chairman of the Judiciary Committee and also the committee I am on. Natural Resources. This has been an ongoing issue. particularly in Natural Resources. when we come to the sue and settle situation. I appreciate my friend from Georgia pointing out that there are groups that dont want rules. that are just out for themselves. I. too. was against the Occupy Wall Street anarchy that was attempted. I have never stood here in support of Wall Street. I fought the Wall Street bailout tooth and nail when friends on the other side of the aisle. many of them. were supporting it. Both sides of the aisle supported it. I am not standing here for Wall Street. I am standing here for fairness for American citizens across the country. That is what most people in both parties want. They want fairness. Here is a report that the tactic of sue and settle \"reached a zenith in Fish and Wildlifes 2011 megasettlement with the Center for Biological Diversity. WildEarth Guardians. and other green groups over the species act. That agreement allowed Fish and Wildlife to claim it must take action on some 750 species covered by 85 legal actions. The deals immediate effect was to tee up 250 species for full protection. including sweeping critical habitat designations that will restrict commercial or other use of millions of acres of private property.\" The problem is. when the judicial system is abused. and as a former litigator. judge. and chief justice. I know when litigants come before the court and they say. \"We have reached an agreement. and here it is.\" then the judges hands are normally tied. sign off on the agreement. but when it is a sympathetic group wanting to take away private property rights from private property owners. when they themselves have done nothing to produce or make that land profitable. to do so unfairly without proper notice by going behind the landowners back. filing a suit with a sympathetic agency like Fish and Wildlife. having the agreed judgment signed. and then all of a sudden the most affected people were not given notice. they have their property rights taken away. I realize there were groups like Occupy Wall Street that dont want anybody having private property rights. Look. the Pilgrims tried it. It doesnt work when you just have a socialist system. share and share alike. because when you pay people the same thing to work and not work. then eventually people quit working. This bill is about fairness. What is wrong with giving notice to all of the people involved and letting them participate? That is the right thing to do."
+    },
+    {
+      "speech_id": "1140107875",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.6427448391914368,
+      "absolute_error": 1.1217448391914369,
+      "signed_error": 1.1217448391914369,
+      "text": "Madam Chair. I have an amendment at the desk. The Acting CHAIR. The Clerk will designate the amendment. The text of the amendment is as follows: Page 73. line 17. insert \". consistent with Executive Order 12898.\" after \"implementation\". The Acting CHAIR. Pursuant to House Resolution 820. the gentleman from Georgia and a Member opposed each will control 5 minutes. The Chair recognizes the gentleman from Georgia."
+    },
+    {
+      "speech_id": "1140062758",
+      "politician_id": "M001160",
+      "target": -0.519,
+      "prediction": 0.5921833515167236,
+      "absolute_error": 1.1111833515167238,
+      "signed_error": 1.1111833515167238,
+      "text": "I yield myself such time as I may consume. I do want to thank the chairman for his patience in getting this over the line. Hopefully. the Senate will see it our way this time. I also want to thank the ranking member. Ms. WATERS. for her diligence in working to get this legislation to the floor and. of course. my friend from Ohio . for working with me on this bill. All of them have been tremendous partners. A long. long. long. long time ago. Mr. STIVERS shook my hand and said that he would continue to work with me until we got this legislation right. and he made good on his word. I also want to thank my friends on the Agriculture Committee. the gentlewoman from Ohio and the gentleman from New York . I credit all of these colleagues with helping this bill pass the Financial Services Committee 570. and the Agriculture Committee by voice vote. We have a bill that sort of works for everyone: business. consumer groups. and regulators. These central treasury units. Mr. Speaker. are financial affiliates of commercial companies. They are. indeed. the corporate best practices because they permit efficient aggregation of the risk of a corporate entity and provide for a single point of contact between the company and financial counterparties. This legislation appropriately treats central treasury units like other interaffiliate transactions in the aggregation and monitoring of risk in businesses. which is exactly what the end user exemption in DoddFrank always intended. For example. if you are a company. you have many inputs and outputs that require you to hedge. like wheat in beermaking or aluminum cans in beermaking. and you need to make sure that you hedge and lock in the price before production. This bill permits the CTU to transact hedging transactions under the DoddFrank end user exemption as principal and as an agent. which is the logic that the CFTC agrees with. The legislation enshrines that logic into statute with appropriate flexibility for the regulator and companies. So I urge all my colleagues to support H.R. 1317. We need to get this legislation across the finish line to the Presidents desk because our end users need this in order to conduct business. Mr. Speaker. I yield back the balance of my time."
+    },
+    {
+      "speech_id": "1140044680",
+      "politician_id": "P000602",
+      "target": 0.66,
+      "prediction": -0.44702255725860596,
+      "absolute_error": 1.107022557258606,
+      "signed_error": -1.107022557258606,
+      "text": "Mr. Chairman. the United States should not let other countries dictate U.S. food policy. This would be absurd. It is exactly what this amendment does. The proponents of this amendment seemingly wish to scare the public with unjustified warning labels on all products produced with any technology or. short of that. punish companies that have the audacity to engage in foreign commerce. Just because European policy has been driven by fearmongering. we should not allow it to be so here in the United States. We should not succumb to this angry rhetoric. We should lead the world in getting this policy right. Now. lets just say. for sake of argument. we were to pass this amendment. I would like to ask: Who would be responsible for enforcement of such a quagmire? What agency licenses exports of food? What agency would be responsible for monitoring where in the world those products went and what specific requirements were placed on them by the countries receiving those products? Assuming such information is actually obtained. that information is likely proprietary business information. exempted from disclosure between agencies by the Freedom of Information Act. Here in the United States. we rely on the FDA for responsibility for food inspection. but as many proponents of mandatory warning labels are quick to point out. the FDA inspects less than 1 percent of the products. Are the proponents just doing this for show? Or do they actually expect an agency to fulfill its enforcement obligation? If so. has this amendment been scored? I can only imagine what the cost will be to the agency to ensure that labels mandated by this amendments sponsors are accurate. Mr. Chairman. this amendment would take us backwards. It would require an even more patchwork set of rules. I urge that we get to uniformity. The logistics of enforcing every product label and their counterpart in 1 of 195 other countries in the world would be costly and a waste of taxpayer dollars. I urge the defeat of this illconceived effort to punish American businessmen and -women who are doing their best to grow our economy. I reserve the balance of my time"
+    },
+    {
+      "speech_id": "1140053260",
+      "politician_id": "P000591",
+      "target": 0.644,
+      "prediction": -0.45789796113967896,
+      "absolute_error": 1.101897961139679,
+      "signed_error": -1.101897961139679,
+      "text": "I would like to express my concerns regarding two provisions in S. 2082. the Department of Veterans Affairs Expiring Authorities Act of 2015: Sec. 501 the increased authorization for the Department of Veterans Affairs (VA) medical facility project in Denver. Colorado and Sec. 412 the modification of authorization for the VA medical facility project in Tampa. Florida which is designated as an emergency."
+    },
+    {
+      "speech_id": "1140052928",
+      "politician_id": "D000197",
+      "target": -0.431,
+      "prediction": 0.6567468047142029,
+      "absolute_error": 1.087746804714203,
+      "signed_error": 1.087746804714203,
+      "text": "Madam Speaker. I yield myself 30 seconds to point out that the gentleman is absolutely correct. Planned Parenthood does not provide mammograms. They do provide breast cancer screenings. But under this bill. if there is a hospital or a clinic that does provide mammograms and they also provide abortions. well. then. the States could prevent funding. So. ironically. under the terms of this bill up for discussion today. mainmograms could be prevented. I dont think that is the intention of the rider of this bill. I yield 11/2 minutes to the gentleman from Texas . a senior member of the Energy and Commerce Committee."
+    },
+    {
+      "speech_id": "1140009006",
+      "politician_id": "M001184",
+      "target": 0.652,
+      "prediction": -0.4267618656158447,
+      "absolute_error": 1.0787618656158449,
+      "signed_error": -1.0787618656158449,
+      "text": "and with Members of both parties. who. like myself. have read the 28 pages and believe the disclosure will not jeopardize sources or methods used in gathering this information. I firmly believe that declassifying the findings is appropriate for a number of reasons. As Thomas Jefferson said: An enlightened citizenry is indispensable for the proper functioning of a republic. and selfgovernment is not possible unless the citizens are educated sufficiently to enable them to exercise oversight. In other words. there can be no accountability without transparency. We must advocate for the need to make these pages public in order to shine a brighter light on the information contained therein and utilize it in framing our foreign policy going forward. In addition. I have met with the spouses. children. siblings. parents of the 9111 victims as well as with representatives from the 9111 Families United for Justice Against Terrorism. They have provided powerful testimony and heartrending submissions regarding how important it is to seek the truth and to bring all those to account who were responsible for the 9111 attacks. Today. at a time when the world continues to face challenges from expanding terrorist organizations such as ISIS. Jabhat alNusra. Boko Haram. and al Shabaab. as well as al Qaeda and its affiliates. we must be mindful of the urgent need to bring their financiers and supporters to justice as well. At an even more basic level. our commitment to one another as citizens in a society that values freedom and justice demands that we hold accountable those who aided and abetted the savage attacks on our homeland and murdered thousands of innocent Americans. When that fundamental duty to protect American citizens has been breached. it is not enough to say that we will \"never forget.\" The military and civilian personnel at the Pentagon. the first responders and office workers in the New York office towers. the passengers and crew of those hijacked planes. and all those families whose hearts still ache. we owe it to them. So I urge my colleagues on both sides of the aisle to not only take the time to review those 28 pages but also consider supporting House Resolution 14. as these families and the American people deserve to have their questions answered."
+    },
+    {
+      "speech_id": "1140061823",
+      "politician_id": "H001065",
+      "target": 0.604,
+      "prediction": -0.47467753291130066,
+      "absolute_error": 1.0786775329113008,
+      "signed_error": -1.0786775329113008,
+      "text": "after Mary Louise Roberts father died during the Depression. she worked in a laundry. then she trained as a nurse. After Pearl Harbor. she joined the Army. Two years later. she waded ashore at Anzio. Italy. to set up a field hospital on the battlefield. The hospital tent was bombed. killing three nurses. Three days later. German artillery killed two more nurses. As shrapnel tore through the burning tent. Mary Roberts calmly supervised surgeries on wounded soldiers. Mary was called \"the Angel of Anzio.\" and was the first woman to win the Silver Star. Today. Mr. Speaker. all you have to do is open the newspaper to see the cruelest kind of barbarism has been reborn in the worldISIS burns people alive and sells women in slave markets in Syria and Iraq. On Veterans Day. let us remember Mary Roberts and all our veterans. and. by the grace of God. offer a prayer of thanks for the soldiers whose courage keeps us safe at home. every day. [] 1215"
+    },
+    {
+      "speech_id": "1140044665",
+      "politician_id": "P000602",
+      "target": 0.66,
+      "prediction": -0.4166649281978607,
+      "absolute_error": 1.0766649281978609,
+      "signed_error": -1.0766649281978609,
+      "text": "said that voters have rejected this. In some ballot initiatives. that is the case. He is right. Why pass a law that takes that power from the voters and invest it here? This is a very serious policy question where the United States House of Representatives is intruding into the efforts of States to represent the people that they serve. By the way. three States have passed laws by overwhelming margins. In Vermont. the Vermont Senate bipartisan body. it was a 262 vote. the Vermont House bipartisan body. it was 11430 vote. In Connecticut. it was 1433 in the House and 351 in the Senate. In Maine. it was 1144. and it was unanimously passed in the Senate 350. What we are doing in the House of Representatives right now is saying to the Vermont legislature. saying to the Maine legislature. and saying to the Connecticut legislature: Drop dead. What you passed. we are taking away. I dont think that is right. I will make an acknowledgement. Sometimes. it is the right thing for the Federal Government or the Congress to preempt State action so that it can have a uniform. acrosstheboard standard. That is what the DeFazio bill does. It acknowledges that so you dont have this patchwork. This bill. with voluntary labeling. in effect. creates a patchwork. Does it mean that company A decides they do want to label and they write the label they want and company B writes another label or doesnt? What does that mean for consumers? First of all. in all likelihood. there will be no labels. Secondly. there will be the patchwork produced by this legislation that is what the critics of the StatebyState approach say they want to avoid. Next. there was an assertion by my friend from Texas. Mr. CONAWAY. that a label is a warning. I think that really goes to the heart of what the dispute here is. Is a label a warning? In fact. the proponents of the DeFazio bill and the opponents of this bill are not asserting that the purpose of the label is to suggest there is scientific evidence indicating GMOs cause health problems. What a label is. is information. and the consumer then decides. Your consumers and my consumers. they decide. Whatever their reason is. they have a right to decide to buy product A or B. depending on what is in it or what is not in it. What is the big fear about letting consumers know? A lot of the big advocates that are pushing this are. in fact. some of these manufacturers that create products that they sell to farmers. and Mr. DEFAZIO outlined that in his argument. They fear that the label will reduce the saleability of that product. Here is the irony: If what they are producing and selling is so good and so nutritious and so tasty and so yummy. why not let the consumer know what is in it? That would be something you would want to advertise. This really is a very profound decision by this Congress. Number one. it is telling States that have been taking initiative on the basis of their citizens desires that they cant do it anymore. Number two. in the name of avoiding a patchwork set of regulations. it is creating the inevitability of a patchwork. Then. three. in a very basic way. it is telling American consumers that it is really none of their business what is in their product. no matter how much they really want to know what is in their product. I urge that we vote \"no\" and defeat this measure and stand for State rights and consumer rights to know. I yield back the balance of my time."
+    },
+    {
+      "speech_id": "1140005246",
+      "politician_id": "W000819",
+      "target": 0.641,
+      "prediction": -0.4333043694496155,
+      "absolute_error": 1.0743043694496155,
+      "signed_error": -1.0743043694496155,
+      "text": "I yield myself such time as I may consume. Thank you. Congresswoman JACKSON LEE. for your eloquence on such an important issue. Mr. Speaker. there are millions of victims who are trapped in the United States and around the world who are suffering in silence. In many cases. the men and women of the Department of Homeland Security. who are on the front lines of the fight. are trying to end this heinous crime and help these victims. This legislation codifies some of the good work already being done to train DHS personnel to detect and prevent human trafficking while also ensuring that such training is specific to the professional roles of the personnel who will utilize it. Moreover. this bill will enable the DHS to equip its nonFederal partners to better counter the devastating effects of human trafficking. In closing. I urge my colleagues to support this critically important. bipartisan bill. I yield back the balance of my time."
+    },
+    {
+      "speech_id": "1140014214",
+      "politician_id": "H001065",
+      "target": 0.604,
+      "prediction": -0.4635670781135559,
+      "absolute_error": 1.067567078113556,
+      "signed_error": -1.067567078113556,
+      "text": "I rise today in remembrance of Wynona Haydon. a beloved woman who recently passed away into the loving arms of our Lord. Wynona married Julian Woodrow Haydon after graduating from high school. and then she began her career as an assistant with the Department of Defense. Throughout her 36year career. she held positions at the Pentagon and at Military Ocean Terminal Sunny Point in North Carolina. There. she met General James Doolittle. General Omar Bradley. and General Dwight D. Eisenhower. She helped usher in the postwar era. alongside many other military officers and personnel. Mr. Speaker. Wynona was proud to be an American. and she was equally proud of being a North Carolinian. Someone once said of Wynona that she was \"made of the stuff that makes life worth living.\" Though known only by those lucky enough to come within her orbit. Wynona lived a life of honesty and hard work. and instilled those traits in her son. her grandson. and her many nieces and nephews. She was a loving and successful mother and grandmother. a smiling joy and inspiration to her friends and those who came in contact with her. In short. Wynona Haydon lived a long and contributing life which brightened the lives of many others. including mine. My thoughts and prayers are with her family and the members of Temple Baptist Church. who are mourning the loss of a beloved woman."
+    },
+    {
+      "speech_id": "1140002215",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.5812285542488098,
+      "absolute_error": 1.06022855424881,
+      "signed_error": 1.06022855424881,
+      "text": "Indeed. the very authors of this study have since repudiated its use in policy debates. and any of their claims should be discredited as ideologically driven. Under President Obama. the economy has roared back to life. Unemployment is falling at the fastest rate in three decades. Consumer and business spending have catalyzed the most growth in over a decade. Our Nations gross domestic product grew at 5 percent between July and September last yearthe fastest since 2003and that will continue to grow throughout this year. Granted. the bottom 99 percent of Americans have not felt the economic uptick that the top 1 percent have enjoyed. but that fact is not due to the cost of regulation but. rather. stagnant wage growth. Mr. Chairman. it is clear that our economy is growing at its fastest rate. I would ask that my amendment. which has been ruled to be in order. will rule the day. I ask for your support."
+    },
+    {
+      "speech_id": "1140093155",
+      "politician_id": "E000288",
+      "target": -0.537,
+      "prediction": 0.5163443088531494,
+      "absolute_error": 1.0533443088531493,
+      "signed_error": 1.0533443088531493,
+      "text": "stated. we should look to the commanders on the ground. So lets look at what they have said. General Campbell. testifying about the Haqqani network. said that it remains the most capable threat to U.S. and coalition forces. Now. what does threat mean? It means that they are trying to kill us and our coalition forces. It is a State Departmentdesignated terrorist organization which harbors al Qaeda and is the most lethal actor on the battlefield. These provisions that will be deleted relate to our ability to fight them. Approximately 30 percent of district centers are under Taliban control and influence or are at such risk. says General Campbell. Now. General Nicholson. who is currently the commander. is doing his review. That is correct. But what we are doing in these provisions is providing the status quo. We are not presuming that he is going to come back and say: Lets cut. we can go do this with less troops. We are allowing that he would have the same resources that General Campbell had so that he would have an ability to defend our troops. Basically. if you go down to these paragraphs that are being deleted. this comes down to some fairly easy decisions: If you believe that ISIL is not a threat to our troops. vote for this amendment. If you believe that ISIL is not a threat to our allies in the Middle East. vote for this amendment. If you believe that the killings that were directed and inspired by ISIL in Brussels and Paris are not a threat to our Nation or our NATO allies. vote for this amendment. If you believe that it is okay for the Taliban to control portions of Afghan territory. even though al Qaeda planned and directed 9111 under Talibancontrolled Afghanistan. vote for this amendment. If you believe that the U.S. and NATO troops should be responsible for Afghan security. and not Afghan security forces. vote for this amendment. If you believe. however. that we have a responsibility for our national security and to our troops. vote against this amendment."
+    },
+    {
+      "speech_id": "1140025804",
+      "politician_id": "G000552",
+      "target": 0.644,
+      "prediction": -0.4061645567417145,
+      "absolute_error": 1.0501645567417146,
+      "signed_error": -1.0501645567417146,
+      "text": "I want to thank the Rules Committee for allowing Mr. BROOKS amendment to be in order. I want to also address these concerns about allowing people to join the military. I fought with my own leadership against a bill that would allow sequester. allow the gutting of our Defense Department. I said it was a mistake. I was told it would never happen. Well. it did. If both sides of the aisle want to find cuts in other programs so we can rebuild our military and let anybody that wants to join the military that is qualified. I am for it. but right now. we are gutting our military. We are telling people who have put their lives in harms way for us that they are going to have to leave. This language basically can be taken up as judicial notice by the appellate courts to tell Judge Hanen in south Texas Federal court: You were wrong. We are lifting the injunction. the very injunction that our Republican leader said we were relying on in breaking our promise. We need this language removed. and then lets work on building the military back up."
+    },
+    {
+      "speech_id": "1140016379",
+      "politician_id": "S000033",
+      "target": -0.546,
+      "prediction": 0.5040744543075562,
+      "absolute_error": 1.0500744543075562,
+      "signed_error": 1.0500744543075562,
+      "text": "not seeing the Senator from Massachusetts. I will make this point: If there is an eminently sensible amendment to come before us. this is it. It addresses the crisis that exists all over this country where young people are graduating college deeply in debt and have that onerous debt around their necks for decades. This amendment simply gives these young people the opportunity to refinance their debts so they can substantially lower their student debt. and in some cases cut their student debt in half. It is hard for me to imagine how anybody could vote against an amendment as sensible as this amendment but so important to millions of families in this country who want to be able to send their kids to college and for the young people who want to graduate college without this oppressive debt. I strongly ask for a \"yes\" vote on this amendment."
+    },
+    {
+      "speech_id": "1140033991",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.5694389343261719,
+      "absolute_error": 1.048438934326172,
+      "signed_error": 1.048438934326172,
+      "text": "Mr. Chairman. on May 28. 2014. narcotics agents. assisted by members of the Habersham County. Georgia. Special Response Team. executed a noknock search warrant on a home on a quiet street. Officers terrified the sleeping family but did not find any drugs when they entered the home. During the raid. a 2yearold child. baby Bou Bou. was badly burned when the officers tossed a flashbang grenade into his playpen which was located in a darkened room. The officers justified their actions by saying that their intelligence indicated that there would be no children present. Mr. Chairman. as an editorial in The Washington Post noted: \"A flashbang grenade is an explosive device that emits a deafening boom and a blinding flash of light. It is designed to temporarily stun the occupants of a building so that the armed men who deployed it can clear the building. It is an instrument of war.\" My amendment is simple. It would prohibit the transfer of flashbang grenades from the Department of Defense to local law enforcement. The Department of Defenses 1033 program has helped to sometimes distort the relationship between the police and the communities they serve by allocating over $5 billion in surplus military equipment to local police. including flashbang grenades. Nothing in current law prevents the military from giving police. including school and university police departments. flashbang grenades. Allowing this loophole to exist puts our communities at risk of increasing militarization. Mr. Chairman. while we have real tensions across the country. our police and their communities are not at war. Funneling free military equipment to the police. however. helps to further deepen the divide in our communities. The same Washington Post article I mentioned earlier cited over a dozen incidents in recent years where police injured themselves or others while using flashbang grenades. This amendment is not about regulating what types of equipment law enforcement agencies should or should not have. Instead. it is about whether this Congress should purchase flashbang grenades for fighting wars abroad and then allow these flashbang grenades to be transferred by the Department of Defense back to local law enforcement agencies for use here at home. Local governments. in consultation with law enforcement agencies that they oversee. should decide what types of equipment the law enforcement agencies can acquire. Law enforcement agencies should not unilaterally make that decision independent of civilian authority. The local government can purchase whatever equipment they deem necessary for use by the agencies under their control through the local budgeting process. and they can also seek financial assistance through Federal grants. This amendment doesnt touch grant money or State or local governments freedom to purchase the equipment they need. The local budget process and Federal grant programs involve making choices based on need and funding. The 1033 program is an unregulated pipeline of free equipment directly from the Pentagon to the law enforcement agency. When the equipment is free and is plentiful and civilian authority is not involved. the calculus is very simple: why not accept free gifts of military equipment. However. if acquiring this equipment militarizes our police departments beyond comprehension. what kind of community policing are we actually performing? Or are we just simply occupying? This amendment. Mr. Chairman. is very common sense. We should consider whether or not we want our country to move in this direction of militarization. and we certainly need our civilian authorities to be involved in that process. So the consequences are too dangerous to keep proliferating this weaponry on our streets. and I would ask that my colleagues support this amendment."
+    },
+    {
+      "speech_id": "1140031316",
+      "politician_id": "F000043",
+      "target": -0.472,
+      "prediction": 0.5748628377914429,
+      "absolute_error": 1.0468628377914428,
+      "signed_error": 1.0468628377914428,
+      "text": "Text is most helpful when put in context. It is true that the Constitution says that it is a citizens right to keep and bear arms. but it says that as part of a wellregulated militia. When we want to focus in on the Second Amendment. it may be helpful for us to have a contextual framework in which the right is connected to responsible and regulated activity on behalf of our community. I yield back the balance of my time."
+    },
+    {
+      "speech_id": "1140106204",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.35817015171051025,
+      "absolute_error": 1.0461701517105102,
+      "signed_error": -1.0461701517105102,
+      "text": "Mr. Chair. the harm that has occurred is from the DoddFrank legislation. and the harm that has occurred by the FSOC designations is twofold. One. the large one. is the fact that it has given a regulator the ability to put financial institutions and nonfinancial institutions and their problems on the backs of the American taxpayers. meaning that you and I and everybody who is listening to us may someday have to reach into their pockets and bail out. once again. Wall Street for its bad decisions. That should end now. Two. the even larger issue. is the failure of DoddFrank. In the legislation here. we are trying to fix the fact that it has had a debilitating effect on the overall economy. It has created disincentives in the marketplace. which is bad for the economy. and it is why we are having such a slow growth in the GDP. which translates into less job growth. fewer jobs for the American public. and fewer jobs for your neighbor and my neighbor as well. We need this legislation to fix it. Mr. Chair. I yield back the balance of my time."
+    },
+    {
+      "speech_id": "1140015468",
+      "politician_id": "P000591",
+      "target": 0.644,
+      "prediction": -0.40145954489707947,
+      "absolute_error": 1.0454595448970796,
+      "signed_error": -1.0454595448970796,
+      "text": "Mr. Chairman. I yield myself such time as I may consume. I want to make a comment about the highway trust fund that was referenced. My colleague from Maryland stated there is nothing in this budget that will deal with the problem that is about to occur in a month and a half. And he is right. This budget deals with fiscal year 2016. which begins in October. The good news. Mr. Chairman. however. is that in last years budget. FY15 budget. which addresses this year. this current year that we are in right now. we also had a proposal to be able to provide for a deficit neutral reserve fund for transportation. which was used previously for MAP21. So a path to how we are able to actually solve the challenges before us. I am so pleased to yield 3 minutes to the gentlewoman from California"
+    },
+    {
+      "speech_id": "1140030878",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.35337358713150024,
+      "absolute_error": 1.0413735871315002,
+      "signed_error": -1.0413735871315002,
+      "text": "Mr. Chair. I yield myself such time as I may consume. I think it is an indication of something. It is an indication of whether this House is more concerned about actually filing true intentional discrimination or is just creating fear in this area by saying that we are going after discrimination based upon disparate impact. It is about whether this House is more concerned about making things easier for all races. for all ethnicities. for all ethnic groups to be able to buy homes and to live and prosper and enjoy a new home or make it more difficult to be able to buy that first home. Allowing the Justice Department to use disparate impact will do just that. It will make it more difficult for those individuals who now find it difficult to buy a home because lenders will not be able to use the proper risk analysis to make those decisions and. therefore. will be less likely to make those loans. For those reasons and for the other philosophical and practical reasons I have already stated. I encourage my colleagues to support this amendment. I yield back the balance of my time."
+    },
+    {
+      "speech_id": "1140067380",
+      "politician_id": "G000552",
+      "target": 0.644,
+      "prediction": -0.39657267928123474,
+      "absolute_error": 1.0405726792812349,
+      "signed_error": -1.0405726792812349,
+      "text": "I want to congratulate the gentleman from Pennsylvania . my friend. and the gentlewoman from Texas . my friend. for having a bill that would actually clean up some problems within Homeland Security. But. as I listen to the debate. including the last gentlewoman who moved for adjournment. I wonder if people who speak on this floor. Mr. Speaker. sometimes listen to themselves. As the gentlewoman pointed outwe could have the words read back. but she actually said that the Times Square bomber. the guy that was trying to blow up people with a bomb in Times Square. could have gone in and bought a gun. Obviously. he wasnt using a gun. We also know that. as our friends across the aisle have proposed more stringent background checks and more extensive gun control laws. that not one of the proposals of this administration would have stopped the killings in Colorado. in Oregon at the community college. or at San Bernardino. This body ought to be about doing things that make a difference. not doing things for show. As far as the nofly list. when we have a process that is conducted behind closed doors. a process that was not formulated and voted on by the elected Members of Congress. that puts people on a nofly list. my friends who support that idea are telling people around the country. including the 200.000 people buying guns in the last month. that we want an arbitrary process by a President. who a Muslim Brotherhood publication in Egypt says is advised by six of their top Muslim brothers. to formulate a listit is not my words. That is the Egyptian publication back in December of 2012. They want that President formulating behind closed doors a list of Americans who can never buy a gun. This is the same administration that has gone after conservative organizations with the IRS. Let me also point out that. before you try to clean out the homes of honest. lawabiding Americans. including a general who is a constituent who keeps ending up on the nofly list. why dont you get rid of the 72 Department of Homeland Security employees who were on the nofly list before you try to take guns away from lawabiding Americans."
+    },
+    {
+      "speech_id": "1140058349",
+      "politician_id": "P000591",
+      "target": 0.644,
+      "prediction": -0.3886328935623169,
+      "absolute_error": 1.032632893562317,
+      "signed_error": -1.032632893562317,
+      "text": "I thank the chairman. Mr. Speaker. this is a difficult and an important issue. With all due respect. I urge my colleagues to proceed with caution regarding a reauthorization of the ExportImport Bank. particularly under the procedural motion that has been used to get this bill to the floor today. Many Members. including myself. have real concerns that we are sidestepping the important work of our committees. in this case. both the Financial Services Committee and the Rules Committee. This leaves no room for amending or altering the legislation to better reflect the overall will of the House. This bill is. in fact. not even a product of the House. It is the exact same text that was taken from the Senate. and. just like this one. it bypassed the committee procedure over there as well. By shortchanging the process. this effort is shortchanging the debate that we should be having about legitimate disagreements over the ExportImport Bank. and. thereby. we are shortchanging the American people. For example. we know that. by statute. 20 percent of the ExportImport Banks authorizations are supposed to go to small businesses. Yet. today only 1 percent of 1 percent of small businesses are actually aided by the Bank. We also know that. when the ExIm subsidizes foreign corporations. it runs the risk of undermining American business. It is estimated that the ExportImport Bank has led to the loss of 7.500 jobs in the American airline industry alone and a loss of over $684 million in revenue. These are serious concerns at a time when we should be fostering a climate of healthy economic opportunity and growth right here at home rather than a system that effectively chooses winners and losers. It may not necessarily be the intention of my colleagues who supported this discharge petition effort to undermine the legislative process or to diminish the importance of our committees or. above all. to limit what we can and should be having here. a healthy debate over legitimate policy disagreements. But. unfortunately. Mr. Speaker. that is precisely what is occurring. Therefore. I urge my colleagues to join me in opposing this process and to stop this dangerous precedent from taking root."
+    }
+  ],
+  "note": "Errors concern speaker-derived labels. Review examples manually for sarcasm, mixed views, procedural language, and keyword reliance; these are not automatically inferred from residuals.",
+  "provenance": "Original saved validation targets and predictions joined to checksum-verified Stanford text by speech ID. Updated Voteview labels were not used."
+}

@@ -1,0 +1,11 @@
+[
+  {"id": "healthcare", "category": "negation", "original": "Healthcare is a human right.", "changed": "Healthcare is not a human right.", "expected_direction": "increase"},
+  {"id": "taxes", "category": "negation", "original": "We should increase taxes on the wealthiest Americans.", "changed": "We should not increase taxes on the wealthiest Americans.", "expected_direction": "increase"},
+  {"id": "wage", "category": "negation", "original": "We should raise the federal minimum wage.", "changed": "We should not raise the federal minimum wage.", "expected_direction": "increase"},
+  {"id": "repeal", "category": "negation", "original": "We should repeal the Affordable Care Act.", "changed": "We should not repeal the Affordable Care Act.", "expected_direction": "decrease"},
+  {"id": "regulation", "category": "negation", "original": "We should eliminate federal environmental regulations.", "changed": "We should not eliminate federal environmental regulations.", "expected_direction": "decrease"},
+  {"id": "gun_laws", "category": "negation", "original": "We should oppose stricter gun laws.", "changed": "We should not oppose stricter gun laws.", "expected_direction": "decrease"},
+  {"id": "sarcasm", "category": "sarcasm", "original": "Giving billionaires another tax break is a great idea.", "changed": "Sure, giving billionaires another tax break is a great idea, because they clearly need more help than struggling families.", "expected_direction": "decrease"},
+  {"id": "mixed", "category": "mixed_views", "original": "We should expand public healthcare.", "changed": "We should expand public healthcare, but I also support lower corporate taxes and fewer business regulations.", "expected_direction": "unspecified"},
+  {"id": "procedural", "category": "procedural", "original": "I ask unanimous consent to address the House for one minute.", "changed": "I ask unanimous consent to address the Senate for one minute.", "expected_direction": "unspecified"}
+]
