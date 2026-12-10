@@ -1,0 +1,629 @@
+{
+  "groups": {
+    "positive": 14832,
+    "negative": 11923
+  },
+  "top_words": {
+    "negative": [
+      {
+        "word": "acidifying",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "acidity",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "aggravate",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "aig",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "antichoice",
+        "document_count": 30,
+        "group_count": 30,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "antihunger",
+        "document_count": 13,
+        "group_count": 13,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "asians",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "azita",
+        "document_count": 13,
+        "group_count": 13,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "braintrust",
+        "document_count": 17,
+        "group_count": 17,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "breadwinners",
+        "document_count": 13,
+        "group_count": 13,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "castile",
+        "document_count": 16,
+        "group_count": 16,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "cater",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "chibok",
+        "document_count": 13,
+        "group_count": 13,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "daesh",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "devry",
+        "document_count": 16,
+        "group_count": 16,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "disinvestment",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "downstate",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "dunlap",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "ecigarette",
+        "document_count": 13,
+        "group_count": 13,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "ecigarettes",
+        "document_count": 17,
+        "group_count": 17,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "ethnicities",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "evicted",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "exxonmobil",
+        "document_count": 36,
+        "group_count": 36,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "fernando",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "fiveminute",
+        "document_count": 29,
+        "group_count": 29,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "flints",
+        "document_count": 15,
+        "group_count": 15,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "fornia",
+        "document_count": 75,
+        "group_count": 75,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "glyphosate",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "gunrelated",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      },
+      {
+        "word": "headwater",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 1.1660612444334586
+      }
+    ],
+    "positive": [
+      {
+        "word": "abortionist",
+        "document_count": 18,
+        "group_count": 18,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "abortionists",
+        "document_count": 15,
+        "group_count": 15,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "aces",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "adherents",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "alamo",
+        "document_count": 16,
+        "group_count": 16,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "alterations",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "anarchy",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "anesthesia",
+        "document_count": 19,
+        "group_count": 19,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "animas",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "apostles",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "arkansans",
+        "document_count": 33,
+        "group_count": 33,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "barret",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "bergdahl",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "bison",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "bozeman",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "casper",
+        "document_count": 27,
+        "group_count": 27,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "checker",
+        "document_count": 13,
+        "group_count": 13,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "chemically",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "coptic",
+        "document_count": 13,
+        "group_count": 13,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "correctness",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "cronyism",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "crunchy",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "dade",
+        "document_count": 14,
+        "group_count": 14,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "dismembered",
+        "document_count": 14,
+        "group_count": 14,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "dismembering",
+        "document_count": 12,
+        "group_count": 12,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "dismemberment",
+        "document_count": 32,
+        "group_count": 32,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "dunford",
+        "document_count": 14,
+        "group_count": 14,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "ffa",
+        "document_count": 11,
+        "group_count": 11,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "fide",
+        "document_count": 10,
+        "group_count": 10,
+        "pmi": 0.8510953798631941
+      },
+      {
+        "word": "fifthgeneration",
+        "document_count": 14,
+        "group_count": 14,
+        "pmi": 0.8510953798631941
+      }
+    ]
+  },
+  "note": "Training speeches only; document-presence PMI in bits. Zero targets excluded. Groups use target sign. Associations are not causal explanations; frequent speakers contribute more documents. min_count applies within each group.",
+  "data_manifest_sha256": "5a77f3461a056749aca07f6225c29c3e38b9d11ca99942cfe759489217b72e44",
+  "ridge": {
+    "negative": [
+      {
+        "term": "republican",
+        "coefficient": -1.2913490533828735
+      },
+      {
+        "term": "vania",
+        "coefficient": -0.910165011882782
+      },
+      {
+        "term": "republicans",
+        "coefficient": -0.8965668082237244
+      },
+      {
+        "term": "vermont",
+        "coefficient": -0.8809450268745422
+      },
+      {
+        "term": "rise in",
+        "coefficient": -0.8626260161399841
+      },
+      {
+        "term": "african",
+        "coefficient": -0.795951783657074
+      },
+      {
+        "term": "the majority",
+        "coefficient": -0.7902884483337402
+      },
+      {
+        "term": "gun",
+        "coefficient": -0.7858469486236572
+      },
+      {
+        "term": "public",
+        "coefficient": -0.7731567621231079
+      },
+      {
+        "term": "houston",
+        "coefficient": -0.773141622543335
+      },
+      {
+        "term": "oregon",
+        "coefficient": -0.7405375838279724
+      },
+      {
+        "term": "undermine",
+        "coefficient": -0.7127461433410645
+      },
+      {
+        "term": "the republicans",
+        "coefficient": -0.6753320097923279
+      },
+      {
+        "term": "corporations",
+        "coefficient": -0.658689022064209
+      },
+      {
+        "term": "me thank",
+        "coefficient": -0.6537801623344421
+      },
+      {
+        "term": "lee",
+        "coefficient": -0.6422795057296753
+      },
+      {
+        "term": "fort worth",
+        "coefficient": -0.6345351934432983
+      },
+      {
+        "term": "fornia",
+        "coefficient": -0.628789484500885
+      },
+      {
+        "term": "my republican",
+        "coefficient": -0.6232943534851074
+      },
+      {
+        "term": "the jackson",
+        "coefficient": -0.6228282451629639
+      },
+      {
+        "term": "this congress",
+        "coefficient": -0.6200452446937561
+      },
+      {
+        "term": "connecticut",
+        "coefficient": -0.6184439063072205
+      },
+      {
+        "term": "and to",
+        "coefficient": -0.5963699817657471
+      },
+      {
+        "term": "let me",
+        "coefficient": -0.5952463150024414
+      },
+      {
+        "term": "young people",
+        "coefficient": -0.590593695640564
+      },
+      {
+        "term": "surveillance",
+        "coefficient": -0.5886859893798828
+      },
+      {
+        "term": "democracy",
+        "coefficient": -0.580439031124115
+      },
+      {
+        "term": "republican colleagues",
+        "coefficient": -0.5776721835136414
+      },
+      {
+        "term": "oppose",
+        "coefficient": -0.5762505531311035
+      },
+      {
+        "term": "bush",
+        "coefficient": -0.5665172338485718
+      }
+    ],
+    "positive": [
+      {
+        "term": "montana",
+        "coefficient": 0.9384250044822693
+      },
+      {
+        "term": "appreciate",
+        "coefficient": 0.9241175055503845
+      },
+      {
+        "term": "georgia",
+        "coefficient": 0.8597464561462402
+      },
+      {
+        "term": "obamacare",
+        "coefficient": 0.8566473722457886
+      },
+      {
+        "term": "bureaucrats",
+        "coefficient": 0.8524127006530762
+      },
+      {
+        "term": "encourage",
+        "coefficient": 0.8038217425346375
+      },
+      {
+        "term": "this administration",
+        "coefficient": 0.7614235281944275
+      },
+      {
+        "term": "utah",
+        "coefficient": 0.7524915933609009
+      },
+      {
+        "term": "islamic",
+        "coefficient": 0.7457663416862488
+      },
+      {
+        "term": "reforms",
+        "coefficient": 0.7383442521095276
+      },
+      {
+        "term": "arkansas",
+        "coefficient": 0.7280006408691406
+      },
+      {
+        "term": "spending",
+        "coefficient": 0.7214139103889465
+      },
+      {
+        "term": "way it",
+        "coefficient": 0.7197147011756897
+      },
+      {
+        "term": "introduced by",
+        "coefficient": 0.7062251567840576
+      },
+      {
+        "term": "regulations",
+        "coefficient": 0.6978891491889954
+      },
+      {
+        "term": "tennessee",
+        "coefficient": 0.6890038847923279
+      },
+      {
+        "term": "free",
+        "coefficient": 0.6613569855690002
+      },
+      {
+        "term": "arizona",
+        "coefficient": 0.6590625643730164
+      },
+      {
+        "term": "gentleman from",
+        "coefficient": 0.6441479921340942
+      },
+      {
+        "term": "gentlewomans",
+        "coefficient": 0.6217995882034302
+      },
+      {
+        "term": "rise today",
+        "coefficient": 0.6194411516189575
+      },
+      {
+        "term": "the gentlewomans",
+        "coefficient": 0.6164974570274353
+      },
+      {
+        "term": "all my",
+        "coefficient": 0.6136658191680908
+      },
+      {
+        "term": "government",
+        "coefficient": 0.6120992302894592
+      },
+      {
+        "term": "unborn",
+        "coefficient": 0.6044936180114746
+      },
+      {
+        "term": "would urge",
+        "coefficient": 0.5930770039558411
+      },
+      {
+        "term": "evil",
+        "coefficient": 0.5780944228172302
+      },
+      {
+        "term": "the president",
+        "coefficient": 0.5767967700958252
+      },
+      {
+        "term": "iowa",
+        "coefficient": 0.5698179006576538
+      },
+      {
+        "term": "will have",
+        "coefficient": 0.5660289525985718
+      }
+    ],
+    "note": "Signed coefficients for TF-IDF features, not individual speech explanations."
+  },
+  "analysis_arguments": {
+    "command": "linguistic",
+    "data": "data/processed/congress114",
+    "ridge_model": "models/ridge-c114",
+    "min_count": 10,
+    "top": 30,
+    "output": "reports/linguistic"
+  }
+}

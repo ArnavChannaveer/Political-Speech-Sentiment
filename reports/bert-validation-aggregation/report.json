@@ -1,0 +1,131 @@
+{
+  "seed": 42,
+  "repeats": 100,
+  "eligible_politicians": 74,
+  "excluded_politicians": 6,
+  "results": [
+    {
+      "speeches_per_politician": 1,
+      "metrics": {
+        "mae": {
+          "mean": 0.26599015779988255,
+          "std": 0.02861369862016318
+        },
+        "mse": {
+          "mean": 0.14334737955434623,
+          "std": 0.026384816037059212
+        },
+        "rmse": {
+          "mean": 0.37692386428799773,
+          "std": 0.03571806384099364
+        },
+        "pearson_r": {
+          "mean": 0.6120527390849706,
+          "std": 0.07412782923663519
+        },
+        "spearman_rho": {
+          "mean": 0.6045668424848585,
+          "std": 0.07293960412534092
+        }
+      }
+    },
+    {
+      "speeches_per_politician": 5,
+      "metrics": {
+        "mae": {
+          "mean": 0.22036469504105002,
+          "std": 0.01338057875142813
+        },
+        "mse": {
+          "mean": 0.07492600283896265,
+          "std": 0.008631662215641427
+        },
+        "rmse": {
+          "mean": 0.2732601949803254,
+          "std": 0.015964607050510702
+        },
+        "pearson_r": {
+          "mean": 0.8126950550116214,
+          "std": 0.030742997790930274
+        },
+        "spearman_rho": {
+          "mean": 0.7861935838409554,
+          "std": 0.029400790822945964
+        }
+      }
+    },
+    {
+      "speeches_per_politician": 10,
+      "metrics": {
+        "mae": {
+          "mean": 0.21583641764953104,
+          "std": 0.009052934076047093
+        },
+        "mse": {
+          "mean": 0.06702421870273965,
+          "std": 0.004806183255547089
+        },
+        "rmse": {
+          "mean": 0.25872373012287475,
+          "std": 0.009287097180794155
+        },
+        "pearson_r": {
+          "mean": 0.8525863452871754,
+          "std": 0.017337399374130213
+        },
+        "spearman_rho": {
+          "mean": 0.822576809973378,
+          "std": 0.018682847451563286
+        }
+      }
+    },
+    {
+      "speeches_per_politician": 20,
+      "metrics": {
+        "mae": {
+          "mean": 0.2127340895787611,
+          "std": 0.004679879505618458
+        },
+        "mse": {
+          "mean": 0.0625228134834432,
+          "std": 0.002499977469135958
+        },
+        "rmse": {
+          "mean": 0.24999546913786402,
+          "std": 0.005007883183789032
+        },
+        "pearson_r": {
+          "mean": 0.8760679604121304,
+          "std": 0.008892884371060155
+        },
+        "spearman_rho": {
+          "mean": 0.8463045115521698,
+          "std": 0.01140143513816097
+        }
+      }
+    }
+  ],
+  "all_speeches_same_cohort": {
+    "n": 74,
+    "mae": 0.2116630413796337,
+    "mse": 0.06030530073627733,
+    "rmse": 0.24557137605241644,
+    "pearson_r": 0.8885114944253764,
+    "spearman_rho": 0.8665388073221911
+  },
+  "note": "Equal politician weight; same cohort across counts; nested random samples without replacement. Standard deviations describe sampling variation, not confidence intervals or training-seed uncertainty.",
+  "analysis_arguments": {
+    "command": "aggregate",
+    "predictions": "models/bert-base-c114/validation_predictions.csv",
+    "counts": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "repeats": 100,
+    "seed": 42,
+    "output": "reports/bert-validation-aggregation"
+  },
+  "predictions_sha256": "3b936e82b0f18ac45450f446ef69dc8fdc540940140297d71e074682fcd2a368"
+}

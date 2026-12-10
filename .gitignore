@@ -12,3 +12,7 @@ pretrained/
 !/models/bert-base-c114/
 /runs/*
 !/runs/bert-base-c114-final-test/
+
+# Baseline evaluation results
+!/runs/mean-c114-final-test/
+!/runs/ridge-c114-final-test/

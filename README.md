@@ -295,7 +295,7 @@ overfit selection; it provides no independent evidence of generalization. No ens
 has been selected yet. Ensemble artifacts reference both original model directories;
 preserve them and their checksums alongside the blend.
 
-Evaluation exports **MAE, RMSE, Pearson r, and Spearman rho**, both across speeches and
+Evaluation exports **MAE, MSE, RMSE, Pearson r, and Spearman rho**, both across speeches and
 after averaging predictions per held-out politician. The second view gives politicians
 equal weight; it does not validate speech-level ideology annotations. There are no
 uncertainty intervals, and speeches by one politician are dependent observations.
@@ -376,3 +376,88 @@ Lewis, Jeffrey B., Keith Poole, Howard Rosenthal, Adam Boche, Aaron Rudkin, and 
 Identity bridge: [unitedstates/congress-legislators, pinned snapshot](https://github.com/unitedstates/congress-legislators/tree/1473ea983d5538c25f5d315626445ab038d8141b).
 Architecture/model documentation: [DistilRoBERTa](https://huggingface.co/distilbert/distilroberta-base)
 and [RoBERTa regression interface](https://huggingface.co/docs/transformers/v4.57.1/en/model_doc/roberta).
+
+## Proposal analyses
+
+These commands use ordinary Python and the existing data/model readers. They never fit a
+model. Each `--output` must be a new or empty directory. Run from the repository root with
+the package installed. Prefer validation results while developing analyses; the BERT test
+set has already been evaluated, so do not use its results to tune models or probe choices.
+
+```bash
+# Training-only word associations; omit --ridge-model if that artifact is unavailable.
+python -m speeches_ideology.analysis linguistic \
+  --data data/processed/congress114 --ridge-model models/ridge-c114 \
+  --output reports/linguistic
+
+# Rank residuals and include speech text for manual review.
+python -m speeches_ideology.analysis errors \
+  --predictions models/bert-base-c114/validation_predictions.csv \
+  --data data/processed/congress114 --split val --output reports/bert-errors
+
+# Review the handwritten diagnostic pairs before interpreting their expected directions.
+python -m speeches_ideology.analysis challenge --model models/bert-base-c114 \
+  --output reports/bert-challenge
+
+# Saved predictions suffice; no model weights or raw text needed.
+python -m speeches_ideology.analysis aggregate \
+  --predictions models/bert-base-c114/validation_predictions.csv \
+  --counts 1 5 10 20 --repeats 100 --seed 42 --output reports/bert-aggregation
+```
+
+PMI uses word presence per training speech and base-2 logs. Negative and positive Voteview
+scores define descriptive groups; zero scores are excluded. This does not replace the
+continuous regression targets. The minimum count is within each group. Ridge coefficients
+show signed feature weights, not causal explanations or per-speech attribution.
+
+Error reports rank absolute residuals and summarize fixed target ranges (below -0.2,
+-0.2 through 0.2, above 0.2). Without `--data`, they still work but omit speech text. Review
+high-error texts manually for negation, sarcasm, mixed views, procedural speech, and keyword
+reliance. Speaker-derived targets cannot establish the true ideology of an individual text.
+
+`src/speeches_ideology/resources/diagnostic_pairs.json` contains a small editable set of
+negation, sarcasm, mixed-view, and procedural examples. Expected directions are provisional
+human judgments, not gold labels. The report records score changes and directional matches;
+it does not claim classification accuracy. Ambiguous probes have unspecified directions.
+Very short probes also differ from the speeches used for training.
+
+The aggregation experiment includes only politicians with at least the largest requested
+speech count. It keeps that cohort fixed across counts and gives each politician equal
+weight. Repeated seeded sampling uses nested subsets without replacement. Reported standard
+deviations measure variation from choosing speeches, not confidence intervals. The report
+also evaluates all available speeches for that same cohort.
+
+### Final baseline comparison
+
+The clone includes BERT validation/test predictions, but not the fitted mean/Ridge models
+or prepared data. Restore those artifacts first. If unavailable, use the existing manual
+training commands above on train/validation data only. No BERT retraining is needed.
+Freeze baseline settings before evaluating the existing test split; do not select settings
+using BERT's published test results. The following commands explicitly evaluate the test:
+
+```bash
+speeches evaluate --model models/mean-c114 --split test --final-test \
+  --output runs/mean-c114-final-test
+speeches evaluate --model models/ridge-c114 --split test --final-test \
+  --output runs/ridge-c114-final-test
+python -m speeches_ideology.analysis compare --predictions \
+  runs/mean-c114-final-test/predictions.csv \
+  runs/ridge-c114-final-test/predictions.csv \
+  runs/bert-base-c114-final-test/predictions.csv \
+  --output reports/final-model-comparison
+```
+
+The comparison verifies identical speech IDs, politician IDs, and targets across files,
+then reports speech and politician MAE, MSE, RMSE, Pearson r, and Spearman rho. It also works
+with validation prediction files. It does not infer split provenance from CSV filenames;
+keep validation and final-test comparisons separate. Existing historical metrics files
+are preserved; new metric calculations include MSE.
+
+For this clone, retrieve the actual BERT weights with `git lfs pull` before inference:
+the small LFS pointer alone is not a checkpoint. Dataset downloads and baseline artifacts
+are separate from the analysis implementation. Training shell scripts default to CUDA;
+on a Mac, use the Python CLI with an appropriate local environment instead.
+
+## Completed analysis results
+
+Start with [the analysis summary](reports/analysis-summary.txt) and [final comparison table](reports/final-model-comparison/comparison.csv). The analysis code, reports, and baseline final-test predictions are included for review. The recreated prepared dataset and mean/Ridge model files remain local and ignored by Git. Rerunning data-dependent analyses requires those local artifacts or recreating them with the original checksum-matching source files. No BERT retraining was needed. The summary identifies all reports and the remaining limitations. Earlier setup notes above describe the initial clone and may mention artifacts that were absent at that time.

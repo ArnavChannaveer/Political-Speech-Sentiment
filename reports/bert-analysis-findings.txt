@@ -1,0 +1,94 @@
+BERT analysis findings — December 8, 2026
+
+Scope: existing BERT checkpoint and original saved validation predictions. No retraining, new labels, or final-test tuning. This report does not require the missing original Voteview CSV.
+
+1. Does averaging more speeches help?
+74 politicians with at least 20 validation speeches; the same cohort at all counts. Six politicians excluded. 100 seeded repetitions, nested samples without replacement, equal weight per politician.
+Speeches | Mean MAE | Sampling SD of MAE | Mean Pearson r
+       1 | 0.2660 | 0.0286 | 0.6121
+       5 | 0.2204 | 0.0134 | 0.8127
+      10 | 0.2158 | 0.0091 | 0.8526
+      20 | 0.2127 | 0.0047 | 0.8761
+MAE decreased by 20.0% from one to twenty speeches. Most MAE improvement occurred between one and five speeches. This supports aggregation for this validation cohort. Sampling SD is not a confidence interval; these are not independent training runs.
+
+2. Negation and other diagnostic probes
+Six handwritten negation pairs: four moved in the expected direction; two moved against it. No pair changed prediction sign. Directional agreement alone therefore does not demonstrate a correct understanding of the statement. Expected directions are provisional judgments, and there are no gold numerical labels.
+
+healthcare (negation)
+Original: Healthcare is a human right.
+Changed: Healthcare is not a human right.
+Scores: 0.5205 -> 0.3614; change -0.1591; expected direction: increase
+
+taxes (negation)
+Original: We should increase taxes on the wealthiest Americans.
+Changed: We should not increase taxes on the wealthiest Americans.
+Scores: 0.1384 -> 0.0722; change -0.0662; expected direction: increase
+
+wage (negation)
+Original: We should raise the federal minimum wage.
+Changed: We should not raise the federal minimum wage.
+Scores: -0.4021 -> -0.3849; change +0.0172; expected direction: increase
+
+repeal (negation)
+Original: We should repeal the Affordable Care Act.
+Changed: We should not repeal the Affordable Care Act.
+Scores: -0.1124 -> -0.2038; change -0.0913; expected direction: decrease
+
+regulation (negation)
+Original: We should eliminate federal environmental regulations.
+Changed: We should not eliminate federal environmental regulations.
+Scores: 0.4830 -> 0.4390; change -0.0440; expected direction: decrease
+
+gun_laws (negation)
+Original: We should oppose stricter gun laws.
+Changed: We should not oppose stricter gun laws.
+Scores: -0.3314 -> -0.3465; change -0.0151; expected direction: decrease
+
+sarcasm (sarcasm)
+Original: Giving billionaires another tax break is a great idea.
+Changed: Sure, giving billionaires another tax break is a great idea, because they clearly need more help than struggling families.
+Scores: -0.2992 -> -0.3294; change -0.0302; expected direction: decrease
+
+mixed (mixed_views)
+Original: We should expand public healthcare.
+Changed: We should expand public healthcare, but I also support lower corporate taxes and fewer business regulations.
+Scores: -0.2925 -> 0.3195; change +0.6119; expected direction: unspecified
+
+procedural (procedural)
+Original: I ask unanimous consent to address the House for one minute.
+Changed: I ask unanimous consent to address the Senate for one minute.
+Scores: 0.2683 -> 0.3582; change +0.0899; expected direction: unspecified
+
+The healthcare and tax negations moved opposite to the expected direction. The single sarcasm probe moved in the expected direction, but one example cannot establish sarcasm handling. The mixed-view probe shifted strongly; the procedural House/Senate substitution also changed the score despite neither sentence expressing a clear ideological stance. These are observations, not proof of the mechanism producing the scores.
+Limitations: this small, hand-selected set is exploratory, short inputs differ from training speeches, and the model predicts speaker voting positions rather than annotated statement ideology. Do not report 4/6 as overall model accuracy.
+
+3. Qualitative review of the five largest validation errors
+Text was recovered by speech ID from checksum-verified Stanford files, retaining original saved labels and predictions. Examples were selected for large errors, so they cannot establish prevalence. The observations below are provisional and need team review. They do not identify causal model features.
+
+Speech 1140034089; politician M001184; target +0.652; prediction -0.585; absolute error 1.237
+The speaker criticizes surveillance and invokes the Fourth Amendment. This is a civil-liberties argument that can cross party lines; its content need not mirror the speaker’s overall voting position.
+
+Speech 1140019061; politician S000033; target -0.546; prediction +0.657; absolute error 1.203
+The text criticizes large banks and subsidies, yet the prediction is positive. This is a candidate for examining financial-topic cues versus stance, not proof that any particular keyword caused the error.
+
+Speech 1140069914; politician D000615; target +0.695; prediction -0.497; absolute error 1.192
+The speaker praises Meals on Wheels, volunteers, senior nutrition, and healthcare savings. Constituency/service language may not uniquely identify ideology. A mismatch with the speaker label is not an independently verified error about the content’s ideology.
+
+Speech 1140031403; politician F000043; target -0.472; prediction +0.710; absolute error 1.182
+The speaker recounts and rejects another member’s accusation that the President acted illegally. Reported opposing views and rebuttal create a useful case for stance/negation review.
+
+Speech 1140106197; politician G000548; target +0.688; prediction -0.453; absolute error 1.141
+The record mixes an amendment, chair/clerk procedural language, and restrictions on too-big-to-fail designations. Multiple voices and legislative wording complicate treating the entire record as one direct ideological statement.
+
+4. Descriptive error by target range
+Range | Speeches | Politicians | Speech MAE
+negative | 2824 | 43 | 0.2584
+near_zero | 146 | 4 | 0.3335
+positive | 1836 | 33 | 0.2341
+Ranges: negative < -0.2; near_zero from -0.2 to +0.2 inclusive; positive > +0.2. The near-zero group has only four politicians, so its higher error is tentative. These ranges describe speaker labels, not neutrality of individual speeches.
+
+5. Completion update
+The original members.csv has now been restored and the remaining analyses completed. See reports/analysis-summary.txt and reports/final-model-comparison/. Earlier results above are preserved.
+
+Sources in the repository: reports/bert-validation-aggregation/report.json; reports/bert-challenge/report.json; reports/bert-validation-errors-with-text/report.json.
+Stanford data attribution: Gentzkow, Shapiro, and Taddy, Congressional Record for the 43rd–114th Congresses: Parsed Speeches and Phrase Counts (Stanford Libraries, 2018), ODC-By 1.0. https://data.stanford.edu/congress_text

@@ -1,0 +1,44 @@
+Completed speech analyses
+
+Start here: reports/final-model-comparison/comparison.csv contains the model comparison; reports/linguistic/report.json contains PMI and Ridge feature weights. Reports and saved final-test predictions are included for review. Prepared data and recreated baseline models remain local and are excluded from the commit.
+
+Data reproduction: the original members.csv and other raw sources pass their pinned checksums. The prepared manifest and all train/validation/test hashes match the original BERT experiment exactly. Splits contain 26,755 / 4,806 / 4,816 speeches and 375 / 80 / 80 politicians.
+
+Final test (same 4,816 speeches and 80 politicians for every model)
+Model | Speech MAE | Speech RMSE | Speech Pearson r | Politician MAE | Politician Pearson r
+Mean baseline | 0.3919 | 0.4156 | undefined | 0.4122 | undefined
+TF-IDF + Ridge | 0.2867 | 0.3461 | 0.5569 | 0.2713 | 0.8675
+BERT | 0.2674 | 0.3696 | 0.5732 | 0.1965 | 0.9042
+
+BERT has lower MAE and higher correlation than Ridge; Ridge has lower speech-level RMSE/MSE. BERT therefore does not win every metric. No statistical significance is claimed.
+Ridge alpha=1 was selected from [0.1, 1, 10, 100] by validation speech MAE; the mean baseline uses training targets only. No hyperparameters were selected on test results. BERT reuses its original saved test predictions. Library/hardware versions differ from the original run: reproduced Ridge validation MAE is 0.304451 vs historical 0.304457. Complete versions are saved in the local model settings.
+
+Linguistic findings
+PMI is based on word presence per training speech, base-2 logs, and groups defined by negative/positive Voteview targets. Regression remains continuous. At minimum group count 10, rare group-exclusive words tie at maximum PMI and alphabetical tie-breaking affects the displayed list. reports/pmi-min100/report.json retains a higher-frequency sensitivity check; no model was changed or selected by that check.
+At minimum count 100, negative-group associations include disparities, flint, lgbt, reproductive, and inequality. Positive-group associations include bureaucrats, prolife, amnesty, unborn, and obamacare. The full ranked lists also include procedural terms and place names; these examples are not a filtered replacement for those lists.
+Ridge negative coefficients include republican, republicans, vermont, and gun. Positive coefficients include montana, georgia, obamacare, and bureaucrats. Place names, procedural phrases, and fragments such as vania demonstrate non-ideological correlates in the learned features. Mentioning the opposing party can be associated with a speaker’s own ideology; coefficients are not proof of word meaning or causal model behavior. Frequent speakers can dominate document counts.
+
+Diagnostics and error review
+BERT moves in the expected direction on 4/6 handwritten negation pairs; Ridge on 5/6. No BERT negation pair changes prediction sign. BERT moves opposite to the expected direction for healthcare and tax examples. Ridge does for taxes. The single sarcasm probe moves in the expected direction for BERT but not Ridge. These small hand-authored probes are exploratory, not a validated accuracy benchmark or proof that either model understands negation.
+reports/bert-validation-errors-with-text/report.json ranks 30 large errors with speech text. The first five include civil-liberties arguments, criticism of large banks, Meals on Wheels praise, rebuttal repeating opposing accusations, and legislative/procedural material. These are qualitative cases, not prevalence estimates or proven causal explanations. Detailed observations and speech IDs are in reports/bert-analysis-findings.txt.
+
+Aggregation
+The same 74 validation politicians with at least 20 speeches were evaluated using 100 seeded samples. Mean MAE for 1/5/10/20 speeches is 0.2660/0.2204/0.2158/0.2127, a roughly 20% reduction from one to twenty. Six politicians were excluded at every count. Sampling standard deviations are not confidence intervals.
+
+Limitations
+Targets are speaker voting positions, not independently annotated speech ideology. Speeches from one politician are dependent. BERT uses capped token chunks; Ridge sees full text. The near-zero validation group contains only four politicians. These analyses do not cover tweets, temporal language shifts, or out-of-domain evaluation.
+
+Reviewable artifacts
+reports/final-model-comparison/: final comparison JSON and CSV.
+reports/linguistic/ and reports/pmi-min100/: training-word associations and coefficients.
+reports/bert-challenge/ and reports/ridge-challenge/: diagnostic pairs and predictions.
+reports/bert-validation-aggregation/: fixed-cohort speech-count experiment.
+reports/bert-validation-errors-with-text/: original-label validation text/error report.
+Local only (not included): models/mean-c114/ and models/ridge-c114/ contain recreated models, settings, and validation predictions.
+runs/mean-c114-final-test/ and runs/ridge-c114-final-test/: evaluation reports and predictions.
+Local only (not included): data/processed/congress114/ contains exact original prepared splits and provenance.
+Local only (not included): data/raw/ contains original labels, source manifest, and downloaded source files.
+
+The reports can be reviewed without the local dataset or baseline model files. Rerunning data-dependent analyses requires those artifacts or recreating them from the original checksum-matching sources. BERT weights remain managed by the existing Git LFS configuration.
+
+Attribution: Gentzkow, Shapiro, and Taddy, Congressional Record for the 43rd–114th Congresses: Parsed Speeches and Phrase Counts (Stanford Libraries, 2018), ODC-By 1.0. https://data.stanford.edu/congress_text . Voteview nominate_dim1 targets from the original pinned snapshot. See licenses/stanford-ODC-By-1.0.pdf.
