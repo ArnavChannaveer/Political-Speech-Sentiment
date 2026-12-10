@@ -1,0 +1,83 @@
+{
+  "models": [
+    {
+      "predictions": "runs/mean-c114-final-test/predictions.csv",
+      "sha256": "97849f33cacc54f7c06be9397ca11927c704bf82b8be512355f02b88b6ff13a5",
+      "metrics": {
+        "speech": {
+          "n": 4816,
+          "mae": 0.3919371499086394,
+          "mse": 0.17274812861931427,
+          "rmse": 0.4156297975594559,
+          "pearson_r": null,
+          "spearman_rho": null
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.41217025369089894,
+          "mse": 0.1872744001822661,
+          "rmse": 0.4327521232556417,
+          "pearson_r": null,
+          "spearman_rho": null
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      }
+    },
+    {
+      "predictions": "runs/ridge-c114-final-test/predictions.csv",
+      "sha256": "acb4cefede6268c10ac7f4be5c8cbda6a9c2ca299058aab3dde60ec63b0d5d38",
+      "metrics": {
+        "speech": {
+          "n": 4816,
+          "mae": 0.2866668979776064,
+          "mse": 0.1197515119763041,
+          "rmse": 0.34605131407972445,
+          "pearson_r": 0.5568744266749242,
+          "spearman_rho": 0.5409175441867309
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.27131578033408865,
+          "mse": 0.09100035711495111,
+          "rmse": 0.30166265449165414,
+          "pearson_r": 0.8674917106327328,
+          "spearman_rho": 0.8019737574783602
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      }
+    },
+    {
+      "predictions": "runs/bert-base-c114-final-test/predictions.csv",
+      "sha256": "caed5a06fc87e037124e667317e0ac0f2657f9bf729b5921646ad2f1b7f8522c",
+      "metrics": {
+        "speech": {
+          "n": 4816,
+          "mae": 0.26741126354036565,
+          "mse": 0.13662792576985602,
+          "rmse": 0.36963214926444915,
+          "pearson_r": 0.5731694667097871,
+          "spearman_rho": 0.5593159577939321
+        },
+        "politician_mean": {
+          "n": 80,
+          "mae": 0.19645394502213837,
+          "mse": 0.05454065574200066,
+          "rmse": 0.23353940939807283,
+          "pearson_r": 0.9042489053374185,
+          "spearman_rho": 0.80689643048989
+        },
+        "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+      }
+    }
+  ],
+  "note": "Paired comparison of the same records. Confirm all files belong to the intended split. No model selection or significance claim is made.",
+  "analysis_arguments": {
+    "command": "compare",
+    "predictions": [
+      "runs/mean-c114-final-test/predictions.csv",
+      "runs/ridge-c114-final-test/predictions.csv",
+      "runs/bert-base-c114-final-test/predictions.csv"
+    ],
+    "output": "reports/final-model-comparison"
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "overall": {
+    "speech": {
+      "n": 4806,
+      "mae": 0.251407864357753,
+      "mse": 0.13157877104194934,
+      "rmse": 0.36273788200565615,
+      "pearson_r": 0.6515061803456632,
+      "spearman_rho": 0.6263605543115927
+    },
+    "politician_mean": {
+      "n": 80,
+      "mae": 0.21249561332635314,
+      "mse": 0.06200555106267584,
+      "rmse": 0.24900913851237638,
+      "pearson_r": 0.8816195075089446,
+      "spearman_rho": 0.8633148343166758
+    },
+    "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+  },
+  "target_groups": {
+    "negative": {
+      "speech": {
+        "n": 2824,
+        "mae": 0.258418896298164,
+        "mse": 0.1407570763088404,
+        "rmse": 0.3751760604154274,
+        "pearson_r": 0.2192936942831341,
+        "spearman_rho": 0.2529848592694757
+      },
+      "politician_mean": {
+        "n": 43,
+        "mae": 0.21364899376675728,
+        "mse": 0.06081479541424557,
+        "rmse": 0.24660655995785183,
+        "pearson_r": 0.5013045046179286,
+        "spearman_rho": 0.5178416434853199
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    },
+    "near_zero": {
+      "speech": {
+        "n": 146,
+        "mae": 0.33349227058234593,
+        "mse": 0.16155286815151104,
+        "rmse": 0.4019363981421825,
+        "pearson_r": -0.129813489924815,
+        "spearman_rho": -0.19022450567219013
+      },
+      "politician_mean": {
+        "n": 4,
+        "mae": 0.27610502794780273,
+        "mse": 0.10533168003014355,
+        "rmse": 0.3245484247845667,
+        "pearson_r": -0.26088722384823015,
+        "spearman_rho": -0.39999999999999997
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    },
+    "positive": {
+      "speech": {
+        "n": 1836,
+        "mae": 0.23409660209821534,
+        "mse": 0.11507781665649384,
+        "rmse": 0.3392312141541427,
+        "pearson_r": 0.2089513538236511,
+        "spearman_rho": 0.20053246637995892
+      },
+      "politician_mean": {
+        "n": 33,
+        "mae": 0.20328249158625689,
+        "mse": 0.05830548976002828,
+        "rmse": 0.2414652972168636,
+        "pearson_r": 0.4910468329326405,
+        "spearman_rho": 0.43740598972991296
+      },
+      "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+    }
+  },
+  "largest_errors": [
+    {
+      "speech_id": "1140034089",
+      "politician_id": "M001184",
+      "target": 0.652,
+      "prediction": -0.5850445628166199,
+      "absolute_error": 1.23704456281662,
+      "signed_error": -1.23704456281662
+    },
+    {
+      "speech_id": "1140019061",
+      "politician_id": "S000033",
+      "target": -0.546,
+      "prediction": 0.6566284894943237,
+      "absolute_error": 1.2026284894943238,
+      "signed_error": 1.2026284894943238
+    },
+    {
+      "speech_id": "1140069914",
+      "politician_id": "D000615",
+      "target": 0.695,
+      "prediction": -0.4971690773963928,
+      "absolute_error": 1.1921690773963927,
+      "signed_error": -1.1921690773963927
+    },
+    {
+      "speech_id": "1140031403",
+      "politician_id": "F000043",
+      "target": -0.472,
+      "prediction": 0.7099562287330627,
+      "absolute_error": 1.1819562287330627,
+      "signed_error": 1.1819562287330627
+    },
+    {
+      "speech_id": "1140106197",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.4529414176940918,
+      "absolute_error": 1.1409414176940917,
+      "signed_error": -1.1409414176940917
+    },
+    {
+      "speech_id": "1140100451",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.6608467102050781,
+      "absolute_error": 1.1398467102050782,
+      "signed_error": 1.1398467102050782
+    },
+    {
+      "speech_id": "1140044666",
+      "politician_id": "P000602",
+      "target": 0.66,
+      "prediction": -0.4754316806793213,
+      "absolute_error": 1.1354316806793214,
+      "signed_error": -1.1354316806793214
+    },
+    {
+      "speech_id": "1140032960",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.4441673457622528,
+      "absolute_error": 1.1321673457622528,
+      "signed_error": -1.1321673457622528
+    },
+    {
+      "speech_id": "1140071565",
+      "politician_id": "G000552",
+      "target": 0.644,
+      "prediction": -0.4879816770553589,
+      "absolute_error": 1.131981677055359,
+      "signed_error": -1.131981677055359
+    },
+    {
+      "speech_id": "1140107875",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.6427448391914368,
+      "absolute_error": 1.1217448391914369,
+      "signed_error": 1.1217448391914369
+    },
+    {
+      "speech_id": "1140062758",
+      "politician_id": "M001160",
+      "target": -0.519,
+      "prediction": 0.5921833515167236,
+      "absolute_error": 1.1111833515167238,
+      "signed_error": 1.1111833515167238
+    },
+    {
+      "speech_id": "1140044680",
+      "politician_id": "P000602",
+      "target": 0.66,
+      "prediction": -0.44702255725860596,
+      "absolute_error": 1.107022557258606,
+      "signed_error": -1.107022557258606
+    },
+    {
+      "speech_id": "1140053260",
+      "politician_id": "P000591",
+      "target": 0.644,
+      "prediction": -0.45789796113967896,
+      "absolute_error": 1.101897961139679,
+      "signed_error": -1.101897961139679
+    },
+    {
+      "speech_id": "1140052928",
+      "politician_id": "D000197",
+      "target": -0.431,
+      "prediction": 0.6567468047142029,
+      "absolute_error": 1.087746804714203,
+      "signed_error": 1.087746804714203
+    },
+    {
+      "speech_id": "1140009006",
+      "politician_id": "M001184",
+      "target": 0.652,
+      "prediction": -0.4267618656158447,
+      "absolute_error": 1.0787618656158449,
+      "signed_error": -1.0787618656158449
+    },
+    {
+      "speech_id": "1140061823",
+      "politician_id": "H001065",
+      "target": 0.604,
+      "prediction": -0.47467753291130066,
+      "absolute_error": 1.0786775329113008,
+      "signed_error": -1.0786775329113008
+    },
+    {
+      "speech_id": "1140044665",
+      "politician_id": "P000602",
+      "target": 0.66,
+      "prediction": -0.4166649281978607,
+      "absolute_error": 1.0766649281978609,
+      "signed_error": -1.0766649281978609
+    },
+    {
+      "speech_id": "1140005246",
+      "politician_id": "W000819",
+      "target": 0.641,
+      "prediction": -0.4333043694496155,
+      "absolute_error": 1.0743043694496155,
+      "signed_error": -1.0743043694496155
+    },
+    {
+      "speech_id": "1140014214",
+      "politician_id": "H001065",
+      "target": 0.604,
+      "prediction": -0.4635670781135559,
+      "absolute_error": 1.067567078113556,
+      "signed_error": -1.067567078113556
+    },
+    {
+      "speech_id": "1140002215",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.5812285542488098,
+      "absolute_error": 1.06022855424881,
+      "signed_error": 1.06022855424881
+    },
+    {
+      "speech_id": "1140093155",
+      "politician_id": "E000288",
+      "target": -0.537,
+      "prediction": 0.5163443088531494,
+      "absolute_error": 1.0533443088531493,
+      "signed_error": 1.0533443088531493
+    },
+    {
+      "speech_id": "1140025804",
+      "politician_id": "G000552",
+      "target": 0.644,
+      "prediction": -0.4061645567417145,
+      "absolute_error": 1.0501645567417146,
+      "signed_error": -1.0501645567417146
+    },
+    {
+      "speech_id": "1140016379",
+      "politician_id": "S000033",
+      "target": -0.546,
+      "prediction": 0.5040744543075562,
+      "absolute_error": 1.0500744543075562,
+      "signed_error": 1.0500744543075562
+    },
+    {
+      "speech_id": "1140033991",
+      "politician_id": "J000288",
+      "target": -0.479,
+      "prediction": 0.5694389343261719,
+      "absolute_error": 1.048438934326172,
+      "signed_error": 1.048438934326172
+    },
+    {
+      "speech_id": "1140031316",
+      "politician_id": "F000043",
+      "target": -0.472,
+      "prediction": 0.5748628377914429,
+      "absolute_error": 1.0468628377914428,
+      "signed_error": 1.0468628377914428
+    },
+    {
+      "speech_id": "1140106204",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.35817015171051025,
+      "absolute_error": 1.0461701517105102,
+      "signed_error": -1.0461701517105102
+    },
+    {
+      "speech_id": "1140015468",
+      "politician_id": "P000591",
+      "target": 0.644,
+      "prediction": -0.40145954489707947,
+      "absolute_error": 1.0454595448970796,
+      "signed_error": -1.0454595448970796
+    },
+    {
+      "speech_id": "1140030878",
+      "politician_id": "G000548",
+      "target": 0.688,
+      "prediction": -0.35337358713150024,
+      "absolute_error": 1.0413735871315002,
+      "signed_error": -1.0413735871315002
+    },
+    {
+      "speech_id": "1140067380",
+      "politician_id": "G000552",
+      "target": 0.644,
+      "prediction": -0.39657267928123474,
+      "absolute_error": 1.0405726792812349,
+      "signed_error": -1.0405726792812349
+    },
+    {
+      "speech_id": "1140058349",
+      "politician_id": "P000591",
+      "target": 0.644,
+      "prediction": -0.3886328935623169,
+      "absolute_error": 1.032632893562317,
+      "signed_error": -1.032632893562317
+    }
+  ],
+  "note": "Errors concern speaker-derived labels. Review examples manually for sarcasm, mixed views, procedural language, and keyword reliance; these are not automatically inferred from residuals.",
+  "analysis_arguments": {
+    "command": "errors",
+    "predictions": "models/bert-base-c114/validation_predictions.csv",
+    "data": null,
+    "split": "val",
+    "top": 30,
+    "output": "reports/bert-validation-errors"
+  },
+  "predictions_sha256": "3b936e82b0f18ac45450f446ef69dc8fdc540940140297d71e074682fcd2a368"
+}

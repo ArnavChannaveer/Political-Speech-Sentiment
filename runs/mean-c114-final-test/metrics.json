@@ -1,0 +1,25 @@
+{
+  "split": "test",
+  "model": "/Users/vedanthsrinath/LIGN-167/Political-Speech-Sentiment/models/mean-c114",
+  "metrics": {
+    "speech": {
+      "n": 4816,
+      "mae": 0.3919371499086394,
+      "mse": 0.17274812861931427,
+      "rmse": 0.4156297975594559,
+      "pearson_r": null,
+      "spearman_rho": null
+    },
+    "politician_mean": {
+      "n": 80,
+      "mae": 0.41217025369089894,
+      "mse": 0.1872744001822661,
+      "rmse": 0.4327521232556417,
+      "pearson_r": null,
+      "spearman_rho": null
+    },
+    "correlation_note": "null when target or prediction range is <= 1e-12; not zero"
+  },
+  "interpretation": "Predicted speaker-derived Voteview NOMINATE first dimension: lower/negative is more liberal and higher/positive more conservative in modern US congressional roll-call space. This is not an independently annotated ideology score for this speech, a probability, or a calibrated confidence. Zero does not establish neutrality.",
+  "settings_sha256": "562b2f594c23cb57de25769309f946e15bfe36f9efd8e8924da5bb50f596ca06"
+}
