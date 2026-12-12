@@ -1,6 +1,7 @@
 import csv
 from pathlib import Path
 from statistics import mean
+from speeches_ideology.data import clean_text
 
 project_directory = Path(__file__).resolve().parents[1]
 predictions_file = (project_directory / "models" / "bert-base-c114" / "validation_predictions.csv")
@@ -19,7 +20,7 @@ with speeches_file.open(encoding="latin-1") as file:
         if speech_id not in predictions:
             continue
 
-        word_count = len(speech.split())
+        word_count = len(clean_text(speech).split())
         if word_count < 100:
             group = "Short"
         elif word_count < 300:

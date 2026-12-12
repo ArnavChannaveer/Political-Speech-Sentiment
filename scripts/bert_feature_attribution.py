@@ -1,14 +1,11 @@
 import json
 import re
 from pathlib import Path
-from random import Random
 from statistics import mean
+import torch
 from speeches_ideology.models import Predictor
 
 TERMS_PER_DIRECTION = 20
-SPEECHES_PER_TERM = 5
-WORDS_PER_EXCERPT = 180
-SEED = 42
 
 def main():
     root = Path(__file__).resolve().parents[1]
@@ -20,35 +17,41 @@ def main():
              ]
     validation_file = (root/"data"/"processed"/"congress114-voteview-refresh"/"val.jsonl")
     with validation_file.open(encoding="utf-8") as file:
-        excerpts = [
-            " ".join(json.loads(line)["text"].split()[:WORDS_PER_EXCERPT])for line in file
-        ]
-    
-    random = Random(SEED)
+        speeches = [json.loads(line)["text"] for line in file]
     examples = []
     for term in terms:
         pattern = re.compile(rf"\b{re.escape(term)}\b", re.IGNORECASE)
-        candidates = []
-        for excerpt in excerpts:
-            edited, matches = pattern.subn(" ", excerpt)
+        for speech in speeches:
+            edited, matches = pattern.subn(" ", speech)
             if matches and edited.strip():
-                candidates.append((excerpt, " ".join(edited.split())))
-        sample = random.sample(candidates,min(SPEECHES_PER_TERM, len(candidates)))
-        examples.extend((term, original, edited) for original, edited  in sample)
+                examples.append((term, speech, " ".join(edited.split())))
 
     if not examples:
-        raise ValueError("No excerpts contained any of the selected terms")
+        raise ValueError("No valid speeches contained any of the selected terms")
+
+    print(f"Term-Speech Comparisons: {len(examples):,}", flush=True)
+    print(f"BERT Prediction: {2*len(examples):,}",flush=True)
+
+    bert_device = "cuda" if torch.cuda.is_available() else "cpu"
+    original_speeches = [original for _, original,_ in examples]
+    edited_speeches = [edited for _,_,edited  in examples]
+
+
 
     print(f"{'Model':<8} {'Term':<24} {'N':>3} {'Mean Shift':>12} {'Mean |Shift|':>14}")
-    for label, folder in (
-        ("BERT", "bert-base-c114"),
-        ("Ridge", "ridge-c114-voteview-refresh"),
+
+
+    for label, folder, device in (
+        ("BERT", "bert-base-c114", bert_device),
+        ("Ridge", "ridge-c114-voteview-refresh", "cpu"),
         ):
-        model = Predictor(root / "models" / folder, device="cpu")
-        originals = model.predict([original for _, original, _ in examples])
-        edited = model.predict([text for _,_, text in examples])
+        print(f"\nRunning {label} on {device}",flush=True)
+        model = Predictor(root / "models" / folder, device=device)
+        original_scores = model.predict(original_speeches)
+        edited_scores = model.predict(edited_speeches)
         by_term = {term: [] for term in terms}
-        for (term, _, _), before, after in zip(examples, originals, edited, strict=True):
+        for (term, _, _), before, after in zip(examples, original_scores, edited_scores, strict=True):
+            # Positive shift means removal lowered the predicted score (moved it left)
             by_term[term].append(float(before-after))
         for term, shifts in by_term.items():
             if shifts:

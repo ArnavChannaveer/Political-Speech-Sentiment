@@ -60,7 +60,7 @@ with speeches_file.open(encoding="latin-1") as file:
 if matched_ids != predictions.keys():
     raise ValueError("Some predictions didn't match a speech")
 
-print(f"{'Topic':<22} {'Speeches':>8} {'Average error':>14}")
+print(f"{'Topic':<22} {'Speeches':>8} {'MAE':>14}")
 for topic, errors in errors_by_topic.items():
     average = f"{mean(errors):.3f}" if errors else "n/a"
     print(f"{topic:22} {len(errors):>8} {average:>14}")
