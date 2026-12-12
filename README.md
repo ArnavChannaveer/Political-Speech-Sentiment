@@ -458,6 +458,25 @@ the small LFS pointer alone is not a checkpoint. Dataset downloads and baseline 
 are separate from the analysis implementation. Training shell scripts default to CUDA;
 on a Mac, use the Python CLI with an appropriate local environment instead.
 
+## Reproducing the validation analyses in Sections 5.2 and 5.3
+
+Run these commands from the repository root with the project environment active. All six analyses
+use the validation split
+
+| Analysis | Run command | Inputs and output |
+| --- | --- | --- |
+| Ideology range | `python scripts/ideology_range.py` | Uses saved BERT validation predictions. Groups speeches by the speaker’s voting-based ideology score and reports MAE and average scores by group. |
+| Speech length | `python scripts/text_length.py` | Uses raw speeches and saved BERT validation predictions. Counts words after cleaning and reports MAE for each length group. |
+| Paired speech length | `python scripts/paired_text_length.py` | Uses raw speeches, validation labels, and the fitted BERT model. Compares the first 100 words with the full cleaned text of the same speeches containing at least 300 cleaned words. |
+| Topic analysis | `python scripts/topic_analysis.py` | Uses raw speeches and saved BERT validation predictions. Assigns topics by distinct keyword matches, labels ties `Mixed`, and labels zero matches `Other`. |
+| Feature attribution | `python scripts/bert_feature_attribution.py` | Uses processed validation speeches, Ridge term rankings, and both fitted models. Removes one term at a time. The signed shift is the original score minus the score after removal. |
+| Keyword removal | `python scripts/keyword_removal.py` | Uses processed validation speeches, validation labels, Ridge term rankings, and the fitted BERT model. Compares keyword removal with removal of the same number of randomly chosen ordinary words from each speech. The control uses seed 42. |
+
+For keyword removal, use **Edited Speeches MAE** to reproduce the comparison reported in the paper.
+**Overall MAE** also includes speeches with no keyword matches, which have identical scores across all
+three conditions
+
+
 ## Completed analysis results
 
 Start with [the analysis summary](reports/analysis-summary.txt) and [final comparison table](reports/final-model-comparison/comparison.csv). The analysis code, reports, and baseline final-test predictions are included for review. The recreated prepared dataset and mean/Ridge model files remain local and ignored by Git. Rerunning data-dependent analyses requires those local artifacts or recreating them with the original checksum-matching source files. No BERT retraining was needed. The summary identifies all reports and the remaining limitations. Earlier setup notes above describe the initial clone and may mention artifacts that were absent at that time.
